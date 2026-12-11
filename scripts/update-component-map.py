@@ -88,7 +88,7 @@ text = f'''# Component Map
 
 [← Back to Broiler Platform](https://github.com/Broiler-Platform)
 
-Updated from the aggregate checkout on **{date}**. The aggregate pins {len(components)} component repositories as Git submodules and also owns integration tools, tests and BOSS. It is not itself a node here.
+Updated from the aggregate checkout on **{date}**. The aggregate pins {len(components)} `Broiler.*` component repositories as Git submodules (plus `broiler-platform.github.io`) and also owns `Broiler.Launcher`, integration tools, tests and BOSS. It is not itself a node here.
 
 ## Reading the graph
 

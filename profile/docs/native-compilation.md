@@ -2,7 +2,7 @@
 
 [← Back to Broiler Platform](https://github.com/Broiler-Platform)
 
-Updated against the aggregate checkout on **23 October 2026**.
+Updated against the aggregate checkout on **10 December 2026**.
 
 NativeAOT publishes managed .NET applications as native executables without requiring an installed .NET runtime. Deployment can still include operating-system libraries, content and other files; a publish setting alone does not prove a single-file distribution, artifact size, warning count or release acceptance.
 
@@ -11,13 +11,17 @@ NativeAOT publishes managed .NET applications as native executables without requ
 | Target | Repository evidence |
 |---|---|
 | Writer Windows x64 / Linux x64 | NativeAOT publish and CI paths; framework-dependent variants also exist |
-| Plate Windows x64 | NativeAOT publish path |
+| Plate Windows x64 / Linux x64 | NativeAOT publish and CI paths; framework-dependent variants also exist |
+| Cells Windows x64 / Linux x64 | NativeAOT publish and CI paths; framework-dependent variants also exist |
+| Broadplay Windows x64 | NativeAOT publish and CI paths; framework-dependent variant also exists |
+| Launcher / All-In-One (`Broiler.Office`) Windows x64 / Linux x64 | NativeAOT publish paths (`Broiler.Launcher` standalone and All-In-One bundling Mail, Writer, Cells, Plate; Browser excluded by default) |
 | Mail Windows x64 / ARM64 | NativeAOT self-contained and framework-dependent validation packages; unsigned builds and draft releases |
-| Android application heads | Separate Android workload and publish path; not the desktop NativeAOT path |
-| Writer WebAssembly | Browser deployment through BOSS; distinct from desktop NativeAOT |
+| Browser & Code Windows x64 / Linux x64 | Self-contained single-file (JIT/ReadyToRun) and framework-dependent; **not NativeAOT** (`Broiler.JS` reflection / `Roslyn` incompatibility) |
+| Android application heads (Browser, Writer, Cells, Mail) | Separate Android workload / Mono AOT publish path; not the desktop NativeAOT path |
+| WebAssembly heads (Launcher, Writer, Cell, Plate, Broadplay) | `Microsoft.NET.Sdk.WebAssembly` (trimmed), served through BOSS or static HTTPS hosting; distinct from desktop NativeAOT |
 | Broiler.VM | NativeAOT host/composition work exists; milestones and support remain unaccepted |
 
-These are source declarations and component documentation, not results from a fresh publish in this update. See the component workflows for configurations and prerequisites: [Writer](https://github.com/Broiler-Platform/Broiler.Writer/tree/main/.github/workflows), [Plate](https://github.com/Broiler-Platform/Broiler.Plate/tree/main/.github/workflows), [Mail](https://github.com/Broiler-Platform/Broiler.Mail/tree/main/.github/workflows).
+These are source declarations and component documentation, not results from a fresh publish in this update. See the component workflows for configurations and prerequisites: [Writer](https://github.com/Broiler-Platform/Broiler.Writer/tree/main/.github/workflows), [Plate](https://github.com/Broiler-Platform/Broiler.Plate/tree/main/.github/workflows), [Cells](https://github.com/Broiler-Platform/Broiler.Cells/tree/main/.github/workflows), [Broadplay](https://github.com/Broiler-Platform/Broiler.Broadplay/tree/main/.github/workflows), [Mail](https://github.com/Broiler-Platform/Broiler.Mail/tree/main/.github/workflows), [Browser](https://github.com/Broiler-Platform/Broiler.Browser/tree/main/.github/workflows).
 
 ## Composition constraints
 
@@ -33,11 +37,11 @@ The checkout contains bytecode execution, a WebAssembly decoder/validator/interp
 
 All VM-0 through VM-7 milestones remain **in progress and unaccepted**. The [status ledger](https://github.com/Broiler-Platform/Broiler.VM/blob/main/docs/roadmap.status.md) and [JavaScript execution-mode record](https://github.com/Broiler-Platform/Broiler.VM/blob/main/src/Broiler.VM.Profile.JavaScript/docs/roadmap.backends.md) define the evidence and limits. Compiling a VM host with NativeAOT does not itself compile guest JavaScript into machine code.
 
-The declared graph now includes a VM → Broiler.JS reference. Browser VM configurations select an optional provider while HtmlBridge DOM bindings still reach Broiler.JS; the current implementation is not an engine-independent replacement of that entire closure.
+The declared graph includes `Broiler.VM -> Broiler.JS` and direct `Broiler.Browser -> Broiler.JS` references. Browser VM configurations select an optional provider while `Broiler.Browser` and HtmlBridge DOM bindings still reach `Broiler.JS`; the current implementation is not an engine-independent replacement of that entire closure.
 
 ## Two uses of WebAssembly
 
-- **Deployment target:** Writer runs inside a user browser, with assets served by BOSS.
+- **Deployment target:** Launcher, Writer, Cell, Plate, and Broadplay run inside a user browser (`Microsoft.NET.Sdk.WebAssembly`), with assets served by BOSS or static HTTPS hosting.
 - **Guest format:** Broiler.VM's WebAssembly profile loads and interprets wasm input. It exists in source but has no accepted support claim.
 
 See [Architecture](architecture.md), [Component Map](component-map.md), and [Contributing](https://github.com/Broiler-Platform/.github/blob/main/CONTRIBUTING.md).

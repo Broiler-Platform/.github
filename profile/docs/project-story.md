@@ -32,7 +32,7 @@ Today the project is moving from combined development snapshots toward separatel
 
 Broiler would not exist without the work of the open-source community.
 
-The project was initially bootstrapped using ideas and code from projects such as **HTML Renderer** and **YantraJS**, both licensed under Apache License 2.0. Many thanks to their authors and contributors for providing such a strong foundation.
+The project was initially bootstrapped using ideas and code from projects such as **HTML Renderer** (BSD 3-Clause License) and **YantraJS** (Apache License 2.0). Many thanks to their authors and contributors for providing such a strong foundation.
 
 Broiler also depends on the broader ecosystem of open standards, test suites, runtimes, libraries, and developer tools that make independent implementation possible.
 

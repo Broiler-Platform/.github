@@ -1,6 +1,6 @@
 # Security Policy
 
-This policy applies to all repositories in the [Broiler-Platform](https://github.com/Broiler-Platform) organization, including every platform component repository (`Broiler.JS`, `Broiler.CSS`, `Broiler.HTML`, `Broiler.DOM`, `Broiler.Graphics`, `Broiler.UI`, `Broiler.Input`, `Broiler.Media`, `Broiler.Documents`, `Broiler.Browser`, `Broiler.Writer`, and the components nested beneath them).
+This policy applies to all repositories in the [Broiler-Platform](https://github.com/Broiler-Platform) organization, including every platform component and application repository (`Broiler.JS`, `Broiler.CSS`, `Broiler.HTML`, `Broiler.DOM`, `Broiler.Graphics`, `Broiler.UI`, `Broiler.UI.Extended`, `Broiler.UI.Shell`, `Broiler.Input`, `Broiler.Media`, `Broiler.Documents`, `Broiler.Documents.Codecs`, `Broiler.Documents.Codecs.Pdf`, `Broiler.Data`, `Broiler.Browser`, `Broiler.Mail`, `Broiler.Writer`, `Broiler.Plate`, `Broiler.Cells`, `Broiler.Broadplay`, `Broiler.Code`, `Broiler.Fond`, `Broiler.Launcher`, and the components nested beneath them).
 
 ---
 
@@ -11,12 +11,13 @@ This policy applies to all repositories in the [Broiler-Platform](https://github
 
 Broiler implements a browser engine, a JavaScript engine, image codecs, and document parsers — all of which process complex, attacker-controllable input. In a mature browser these components are hardened and sandboxed. **In Broiler they are not yet.**
 
-Specifically, and by the project's own [human review records](https://github.com/Broiler-Platform/Broiler/blob/main/HUMAN_REVIEW.md):
+Specifically, and by the project's own [human review records](https://github.com/Broiler-Platform/Broiler/blob/main/HUMAN_REVIEW.md) and [Preview 0 security boundaries](https://github.com/Broiler-Platform/Broiler/blob/main/docs/bluebird-preview-0-security-boundaries.md):
 
 - JavaScript execution and host integration are security-sensitive and **do not constitute a sandbox**. Script does not run inside a security boundary.
+- `Broiler.Mail` inline HTML preview currently executes **in-process without OS process containment**.
 - Renderer paths are **not hardened against hostile HTML and CSS**.
-- Image codecs, other untrusted binary input, and native platform interop are security-sensitive areas under active review.
-- Several components remain **pending review** rather than approved.
+- Document codecs, image codecs, other untrusted binary input, and native platform interop are security-sensitive areas under active review.
+- Several components remain **pending review** rather than approved, and Preview 0 binaries are **unsigned** (verify downloads via `SHA256SUMS.txt`, `suite-release.json` / `component-release.json`, CycloneDX `SBOM.cdx.json`, and GitHub Actions OIDC build provenance attestations).
 
 **Use Broiler only with controlled, non-hostile input**, unless the host application provides its own isolation. Do not use it to render untrusted web content in a security-sensitive context.
 
@@ -90,10 +91,11 @@ If you are unsure which side a finding falls on, report it privately and let the
 
 | Version | Supported |
 |---------|-----------|
-| The latest Preview Release of the affected application — [Browser](https://github.com/Broiler-Platform/Broiler.Browser/releases), [Writer](https://github.com/Broiler-Platform/Broiler.Writer/releases), [Plate](https://github.com/Broiler-Platform/Broiler.Plate/releases) | ✅ |
+| **Broiler Platform Suite — Bluebird — Preview 0** (`0.1.0-bluebird.0`, prerelease) | ✅ *(best-effort preview fixes)* |
+| The latest Preview Release of the affected application — [Browser](https://github.com/Broiler-Platform/Broiler.Browser/releases), [Writer](https://github.com/Broiler-Platform/Broiler.Writer/releases), [Plate](https://github.com/Broiler-Platform/Broiler.Plate/releases), [Cells](https://github.com/Broiler-Platform/Broiler.Cells/releases), [Mail](https://github.com/Broiler-Platform/Broiler.Mail/releases), [Broadplay](https://github.com/Broiler-Platform/Broiler.Broadplay/releases) | ✅ |
 | The latest preview NuGet package of the affected component | ✅ |
 | `main` branch of the affected repository | ✅ |
-| Earlier previews, and the discontinued combined snapshots from the `Broiler` superproject | ❌ |
+| Earlier previews, `office-v*-demo.*`, excluded prototypes (`Broiler.Fond` / `Broiler.Code` in suite scope), and the discontinued combined snapshots from the `Broiler` superproject | ❌ |
 
 Each application and each platform component releases from its own repository, so "the latest release" is per repository rather than one number for the whole platform. Fixes land on `main` and reach users in that repository's next preview. There are no long-term support branches, and prior previews are not patched.
 

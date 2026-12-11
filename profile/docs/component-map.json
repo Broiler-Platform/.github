@@ -1,31 +1,50 @@
 {
-  "date": "2026-10-23",
-  "aggregate_commit": "3e605565512e9a4fd9f4b0b91d279639fc1a4c1f",
+  "date": "2026-12-10",
+  "aggregate_commit": "4d5ece63aa0f172633b42ae17a803cab08a09901",
   "scope": "Component-owned tracked product csproj files; all declared conditions included; no MSBuild evaluation; excludes tests, samples, demos, benchmarks, eng, tools and docs.",
   "components": [
     {
+      "name": "Broiler.Broadplay",
+      "commit": "830202db3abc62403f5d4ba361deaaf4c317fc0b",
+      "tracked_changes": "",
+      "projects": 4,
+      "level": 8,
+      "dependencies": [
+        "Broiler.Graphics",
+        "Broiler.Hosting",
+        "Broiler.Input",
+        "Broiler.Media",
+        "Broiler.Native",
+        "Broiler.UI",
+        "Broiler.UI.Shell"
+      ]
+    },
+    {
       "name": "Broiler.Browser",
-      "commit": "115ac3e1d59641e2565a9022feedc2d374289f60",
+      "commit": "65f96d2c15fd7d28e1e50f8623745f4b872bab7e",
       "tracked_changes": "",
       "projects": 6,
-      "level": 6,
+      "level": 8,
       "dependencies": [
         "Broiler.CSS",
         "Broiler.DOM",
-        "Broiler.Documents",
+        "Broiler.Documents.Codecs.Pdf",
         "Broiler.Graphics",
         "Broiler.HTML",
         "Broiler.Hosting",
         "Broiler.HtmlBridge",
         "Broiler.Input",
+        "Broiler.JS",
         "Broiler.Layout",
+        "Broiler.Native",
         "Broiler.Net",
-        "Broiler.UI"
+        "Broiler.UI",
+        "Broiler.UI.Shell"
       ]
     },
     {
       "name": "Broiler.CSS",
-      "commit": "521e6cda3053e2381034df1aef798d5f2e1b2bae",
+      "commit": "5ad4c83ecfb38478fcbd66a3520fa96a865f442a",
       "tracked_changes": "",
       "projects": 2,
       "level": 1,
@@ -35,41 +54,57 @@
     },
     {
       "name": "Broiler.Cells",
-      "commit": "94feebcbb41b83e9f93a9336546b9ed0a25a4239",
+      "commit": "c84819d2042ab9b3610ead171e03f9007576e8ae",
       "tracked_changes": "",
-      "projects": 3,
-      "level": 6,
+      "projects": 7,
+      "level": 8,
       "dependencies": [
         "Broiler.Documents",
+        "Broiler.Documents.Codecs",
+        "Broiler.Documents.Codecs.Pdf",
         "Broiler.Graphics",
         "Broiler.Hosting",
-        "Broiler.UI"
+        "Broiler.Input",
+        "Broiler.Media",
+        "Broiler.Native",
+        "Broiler.UI",
+        "Broiler.UI.Shell"
       ]
     },
     {
       "name": "Broiler.Code",
-      "commit": "54ce0b9339a0988358f9d39500cfa0c709000e38",
+      "commit": "2cd0e2e3f8fa174c1ca290b19e43f87b9f009592",
       "tracked_changes": "",
-      "projects": 9,
-      "level": 6,
+      "projects": 6,
+      "level": 8,
       "dependencies": [
         "Broiler.Graphics",
         "Broiler.Hosting",
         "Broiler.Input",
-        "Broiler.UI"
+        "Broiler.Native",
+        "Broiler.UI",
+        "Broiler.UI.Extended"
       ]
     },
     {
       "name": "Broiler.DOM",
-      "commit": "503560f09c2534bc9532a54a9078824b70acda32",
+      "commit": "8766e1524aff02e6bf12070dd1758f4c6fac09bf",
       "tracked_changes": "",
       "projects": 2,
       "level": 0,
       "dependencies": []
     },
     {
+      "name": "Broiler.Data",
+      "commit": "6151fbb608b01c09229886638f8d38da7b5f5cb5",
+      "tracked_changes": "",
+      "projects": 8,
+      "level": 0,
+      "dependencies": []
+    },
+    {
       "name": "Broiler.DateTime",
-      "commit": "8de12cc335170fb17ef9055458a125982e089b61",
+      "commit": "f9a9b8394bc85446ce43d73c443c5d0c4be5c74d",
       "tracked_changes": "",
       "projects": 1,
       "level": 0,
@@ -77,27 +112,57 @@
     },
     {
       "name": "Broiler.Documents",
-      "commit": "a8330f751e8cba76d82e3038e195498a8ccf021c",
+      "commit": "5c5f2d3f1eb2a34e1c5f471b7b1e6dd06193c555",
       "tracked_changes": "",
-      "projects": 14,
+      "projects": 4,
       "level": 3,
       "dependencies": [
+        "Broiler.Graphics"
+      ]
+    },
+    {
+      "name": "Broiler.Documents.Codecs",
+      "commit": "c8259634b9be9cb2e74c78b547a820dc173145d9",
+      "tracked_changes": "",
+      "projects": 12,
+      "level": 5,
+      "dependencies": [
         "Broiler.DOM",
+        "Broiler.Documents",
+        "Broiler.Documents.Codecs.Pdf",
+        "Broiler.Graphics",
+        "Broiler.Media"
+      ]
+    },
+    {
+      "name": "Broiler.Documents.Codecs.Pdf",
+      "commit": "04ddd8070a1b40742668ac2ebc9981ce34cee85d",
+      "tracked_changes": "",
+      "projects": 3,
+      "level": 4,
+      "dependencies": [
+        "Broiler.Documents",
         "Broiler.Graphics",
         "Broiler.Media"
       ]
     },
     {
       "name": "Broiler.Fond",
-      "commit": "ab4e3f701184b48c71f9bb5badb57ee29937df97",
+      "commit": "51a79b72ff458f7a7a8ed852b5a94d50dca73d26",
       "tracked_changes": "",
-      "projects": 2,
-      "level": 0,
-      "dependencies": []
+      "projects": 3,
+      "level": 8,
+      "dependencies": [
+        "Broiler.Graphics",
+        "Broiler.Hosting",
+        "Broiler.Native",
+        "Broiler.UI",
+        "Broiler.UI.Shell"
+      ]
     },
     {
       "name": "Broiler.Graphics",
-      "commit": "adb95848312c5c101ae03cb49defe6f056a51a0b",
+      "commit": "9dd6ea4b88570975810061fcafc8b01c62b798da",
       "tracked_changes": "",
       "projects": 7,
       "level": 2,
@@ -108,7 +173,7 @@
     },
     {
       "name": "Broiler.HTML",
-      "commit": "afc95ae778c0fc5873f25cd8e11416f73b6385b6",
+      "commit": "ca7114215a6665558e5d02961a60302878830dc8",
       "tracked_changes": "",
       "projects": 7,
       "level": 4,
@@ -123,20 +188,22 @@
     },
     {
       "name": "Broiler.Hosting",
-      "commit": "bc87488fbaab10574b039239f6be8a9830289dd4",
+      "commit": "6387e27864c9b89ff2070cd2d030329666341ac1",
       "tracked_changes": "",
-      "projects": 3,
-      "level": 5,
+      "projects": 5,
+      "level": 7,
       "dependencies": [
         "Broiler.Graphics",
         "Broiler.Input",
         "Broiler.Native",
-        "Broiler.UI"
+        "Broiler.UI",
+        "Broiler.UI.Extended",
+        "Broiler.UI.Shell"
       ]
     },
     {
       "name": "Broiler.HtmlBridge",
-      "commit": "c253d1a35d17331eabe867bce1cd3eda852b2992",
+      "commit": "334974f90c655181bba2ea6587ebb65336154c5a",
       "tracked_changes": "",
       "projects": 5,
       "level": 5,
@@ -151,9 +218,9 @@
     },
     {
       "name": "Broiler.Input",
-      "commit": "a7b5f43729574c70c1bd412a07e6df7f7105c7d7",
+      "commit": "345206ec059866a342ed9c5143b926feb8b79d2e",
       "tracked_changes": "",
-      "projects": 24,
+      "projects": 28,
       "level": 2,
       "dependencies": [
         "Broiler.Media",
@@ -162,9 +229,9 @@
     },
     {
       "name": "Broiler.JS",
-      "commit": "5654ff8f2b8c466c36fd365a50f3b73dd0be1fb4",
+      "commit": "18345e2b1dfc08a4d6ed91c8bd1c130a15fc783d",
       "tracked_changes": "",
-      "projects": 29,
+      "projects": 32,
       "level": 2,
       "dependencies": [
         "Broiler.RegEx",
@@ -173,7 +240,7 @@
     },
     {
       "name": "Broiler.JSeal",
-      "commit": "ebb5e6ac0ed8921e224d822e6aa7d26404a3a079",
+      "commit": "a1216a80034e185d69d0d76d9ef855105698c00b",
       "tracked_changes": "",
       "projects": 7,
       "level": 4,
@@ -184,36 +251,41 @@
     },
     {
       "name": "Broiler.Layout",
-      "commit": "d7634ba58f1806fc82a83e393a7394edc7ca0028",
+      "commit": "1485245034afe444c1ec1eceebfa15a0d5c00ee4",
       "tracked_changes": "",
       "projects": 1,
       "level": 3,
       "dependencies": [
         "Broiler.CSS",
         "Broiler.DOM",
-        "Broiler.Graphics"
+        "Broiler.Graphics",
+        "Broiler.Media"
       ]
     },
     {
       "name": "Broiler.Mail",
-      "commit": "6bc06ae5ff2e0353f799be7fd61a47916267cc00",
+      "commit": "3cff99a9de3af31f082d2cb5f8dc804c6d104f4b",
       "tracked_changes": "",
       "projects": 7,
-      "level": 6,
+      "level": 8,
       "dependencies": [
+        "Broiler.Data",
         "Broiler.Graphics",
         "Broiler.HTML",
         "Broiler.Hosting",
         "Broiler.Media",
         "Broiler.Native",
-        "Broiler.UI"
+        "Broiler.Net",
+        "Broiler.UI",
+        "Broiler.UI.Extended",
+        "Broiler.UI.Shell"
       ]
     },
     {
       "name": "Broiler.Media",
-      "commit": "ba0466e2cc9494debac72688ec2c20661e336fbe",
+      "commit": "8d8b3ba34464b874e3a1be6f5b4595b90db55731",
       "tracked_changes": "",
-      "projects": 9,
+      "projects": 10,
       "level": 1,
       "dependencies": [
         "Broiler.Native"
@@ -221,7 +293,7 @@
     },
     {
       "name": "Broiler.Native",
-      "commit": "05bfffeb1012142ca26e9e32a428a792edde777a",
+      "commit": "0e42357fd7507e0dccd04e817c84ab52e04a3f6a",
       "tracked_changes": "",
       "projects": 5,
       "level": 0,
@@ -229,7 +301,7 @@
     },
     {
       "name": "Broiler.Net",
-      "commit": "0f8bd3caa2523a303c6d717485ccdf23ef56e892",
+      "commit": "30ab0b26a70ef04ed87c766ce4d25f7b6dcf9793",
       "tracked_changes": "",
       "projects": 1,
       "level": 0,
@@ -237,24 +309,29 @@
     },
     {
       "name": "Broiler.Plate",
-      "commit": "469f5344c4da3aa33e238b124a3eb6c3381f47e1",
+      "commit": "7bc03810cc7b0c096ff9ad657df755c9d7023c96",
       "tracked_changes": "",
-      "projects": 2,
-      "level": 6,
+      "projects": 4,
+      "level": 8,
       "dependencies": [
         "Broiler.Documents",
+        "Broiler.Documents.Codecs",
+        "Broiler.Documents.Codecs.Pdf",
         "Broiler.Graphics",
         "Broiler.Hosting",
         "Broiler.Input",
         "Broiler.Media",
-        "Broiler.UI"
+        "Broiler.Native",
+        "Broiler.UI",
+        "Broiler.UI.Extended",
+        "Broiler.UI.Shell"
       ]
     },
     {
       "name": "Broiler.RegEx",
-      "commit": "07993420d6780d3a973282e5ec91ad6a51efcb8c",
+      "commit": "b288182a65ba323c5031b4160215e689780f2e01",
       "tracked_changes": "",
-      "projects": 1,
+      "projects": 2,
       "level": 1,
       "dependencies": [
         "Broiler.Unicode"
@@ -262,7 +339,7 @@
     },
     {
       "name": "Broiler.Terminal",
-      "commit": "6baf6749a0808b9c622ee8191b5ac45b29dbce9c",
+      "commit": "bba6f8379b34bf58585ac80d3299fea8dae5bc2d",
       "tracked_changes": "",
       "projects": 0,
       "level": 0,
@@ -270,51 +347,442 @@
     },
     {
       "name": "Broiler.UI",
-      "commit": "dd7d4c00daca04cf7022a1db128523d9ae28dea1",
+      "commit": "b0968db7f676052930d7eaae5e6a847b5fd612dc",
       "tracked_changes": "",
-      "projects": 66,
-      "level": 4,
+      "projects": 75,
+      "level": 3,
       "dependencies": [
-        "Broiler.Documents",
         "Broiler.Graphics",
         "Broiler.Input"
       ]
     },
     {
-      "name": "Broiler.Unicode",
-      "commit": "0faa1f9aaf5091f55e6cfe2ffe7de0693a68ae55",
+      "name": "Broiler.UI.Extended",
+      "commit": "aa64ede9caa2d4d0d68758b8e24d7f52e4076fd0",
       "tracked_changes": "",
       "projects": 7,
+      "level": 6,
+      "dependencies": [
+        "Broiler.Documents",
+        "Broiler.Documents.Codecs",
+        "Broiler.Graphics",
+        "Broiler.UI"
+      ]
+    },
+    {
+      "name": "Broiler.UI.Shell",
+      "commit": "c7fbd9e20935002d97719a17a50f57168b17e7a3",
+      "tracked_changes": "",
+      "projects": 12,
+      "level": 4,
+      "dependencies": [
+        "Broiler.Graphics",
+        "Broiler.Input",
+        "Broiler.UI"
+      ]
+    },
+    {
+      "name": "Broiler.Unicode",
+      "commit": "3c20e35e725f5bb56a1a04c9d8e0d6195d80b879",
+      "tracked_changes": "",
+      "projects": 12,
       "level": 0,
       "dependencies": []
     },
     {
       "name": "Broiler.VM",
-      "commit": "1f253ff7a6ba67051854c52b6e9a68a3e1f65f31",
+      "commit": "e781732b8535e9a94ce62de82ce5de11a1816be8",
       "tracked_changes": "",
       "projects": 23,
       "level": 3,
       "dependencies": [
-        "Broiler.JS"
+        "Broiler.JS",
+        "Broiler.Native",
+        "Broiler.Unicode"
       ]
     },
     {
       "name": "Broiler.Writer",
-      "commit": "08fe637c26de39ea1876927b0ad2a715d86a4c11",
+      "commit": "48d95ccb9cc9c1f9c78015a0adca5491ad6437f3",
       "tracked_changes": "",
       "projects": 6,
-      "level": 6,
+      "level": 8,
       "dependencies": [
         "Broiler.Documents",
+        "Broiler.Documents.Codecs",
+        "Broiler.Documents.Codecs.Pdf",
         "Broiler.Graphics",
         "Broiler.Hosting",
         "Broiler.Input",
         "Broiler.Media",
-        "Broiler.UI"
+        "Broiler.Native",
+        "Broiler.UI",
+        "Broiler.UI.Extended",
+        "Broiler.UI.Shell"
       ]
     }
   ],
   "evidence": [
+    {
+      "source": "Broiler.Broadplay",
+      "target": "Broiler.Graphics",
+      "project": "src/Broiler.Broadplay.Linux/Broiler.Broadplay.Linux.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Graphics",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Broadplay",
+      "target": "Broiler.Graphics",
+      "project": "src/Broiler.Broadplay.Linux/Broiler.Broadplay.Linux.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Graphics.Linux",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Broadplay",
+      "target": "Broiler.Graphics",
+      "project": "src/Broiler.Broadplay.Linux/Broiler.Broadplay.Linux.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Graphics.Linux.OpenGL",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Broadplay",
+      "target": "Broiler.Hosting",
+      "project": "src/Broiler.Broadplay.Linux/Broiler.Broadplay.Linux.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Hosting.Linux",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Broadplay",
+      "target": "Broiler.Input",
+      "project": "src/Broiler.Broadplay.Linux/Broiler.Broadplay.Linux.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Input.Keyboard.Linux",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Broadplay",
+      "target": "Broiler.Input",
+      "project": "src/Broiler.Broadplay.Linux/Broiler.Broadplay.Linux.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Input.Linux",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Broadplay",
+      "target": "Broiler.Input",
+      "project": "src/Broiler.Broadplay.Linux/Broiler.Broadplay.Linux.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Input.Mouse.Linux",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Broadplay",
+      "target": "Broiler.Media",
+      "project": "src/Broiler.Broadplay.Linux/Broiler.Broadplay.Linux.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Media.Image.Managed",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Broadplay",
+      "target": "Broiler.Graphics",
+      "project": "src/Broiler.Broadplay.WebAssembly/Broiler.Broadplay.WebAssembly.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Graphics.WebAssembly",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Broadplay",
+      "target": "Broiler.Hosting",
+      "project": "src/Broiler.Broadplay.WebAssembly/Broiler.Broadplay.WebAssembly.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Hosting.WebAssembly",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Broadplay",
+      "target": "Broiler.Media",
+      "project": "src/Broiler.Broadplay.WebAssembly/Broiler.Broadplay.WebAssembly.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Media.Image.Managed",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Broadplay",
+      "target": "Broiler.Graphics",
+      "project": "src/Broiler.Broadplay.Windows/Broiler.Broadplay.Windows.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Graphics",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Broadplay",
+      "target": "Broiler.Graphics",
+      "project": "src/Broiler.Broadplay.Windows/Broiler.Broadplay.Windows.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Graphics.Windows",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Broadplay",
+      "target": "Broiler.Hosting",
+      "project": "src/Broiler.Broadplay.Windows/Broiler.Broadplay.Windows.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Hosting.Windows",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Broadplay",
+      "target": "Broiler.Media",
+      "project": "src/Broiler.Broadplay.Windows/Broiler.Broadplay.Windows.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Media.Image.Managed",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Broadplay",
+      "target": "Broiler.Native",
+      "project": "src/Broiler.Broadplay.Windows/Broiler.Broadplay.Windows.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Native.Windows",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Broadplay",
+      "target": "Broiler.Graphics",
+      "project": "src/Broiler.Broadplay/Broiler.Broadplay.Core.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Graphics",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Broadplay",
+      "target": "Broiler.Input",
+      "project": "src/Broiler.Broadplay/Broiler.Broadplay.Core.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Input.Keyboard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Broadplay",
+      "target": "Broiler.Media",
+      "project": "src/Broiler.Broadplay/Broiler.Broadplay.Core.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Media",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Broadplay",
+      "target": "Broiler.Media",
+      "project": "src/Broiler.Broadplay/Broiler.Broadplay.Core.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Media.Audio",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Broadplay",
+      "target": "Broiler.Media",
+      "project": "src/Broiler.Broadplay/Broiler.Broadplay.Core.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Media.Audio.Managed",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Broadplay",
+      "target": "Broiler.Media",
+      "project": "src/Broiler.Broadplay/Broiler.Broadplay.Core.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Media.Containers",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Broadplay",
+      "target": "Broiler.Media",
+      "project": "src/Broiler.Broadplay/Broiler.Broadplay.Core.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Media.Video",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Broadplay",
+      "target": "Broiler.UI",
+      "project": "src/Broiler.Broadplay/Broiler.Broadplay.Core.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Broadplay",
+      "target": "Broiler.UI.Shell",
+      "project": "src/Broiler.Broadplay/Broiler.Broadplay.Core.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.AboutDialog",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Broadplay",
+      "target": "Broiler.UI.Shell",
+      "project": "src/Broiler.Broadplay/Broiler.Broadplay.Core.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.AboutDialog.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Broadplay",
+      "target": "Broiler.UI",
+      "project": "src/Broiler.Broadplay/Broiler.Broadplay.Core.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.Button.Stage",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Broadplay",
+      "target": "Broiler.UI",
+      "project": "src/Broiler.Broadplay/Broiler.Broadplay.Core.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.Dialog.Stage",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Broadplay",
+      "target": "Broiler.UI",
+      "project": "src/Broiler.Broadplay/Broiler.Broadplay.Core.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.Dialog.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Broadplay",
+      "target": "Broiler.UI",
+      "project": "src/Broiler.Broadplay/Broiler.Broadplay.Core.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.Edit.Stage",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Broadplay",
+      "target": "Broiler.UI.Shell",
+      "project": "src/Broiler.Broadplay/Broiler.Broadplay.Core.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.FileDialog.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Broadplay",
+      "target": "Broiler.UI",
+      "project": "src/Broiler.Broadplay/Broiler.Broadplay.Core.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.Label.Stage",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Broadplay",
+      "target": "Broiler.UI",
+      "project": "src/Broiler.Broadplay/Broiler.Broadplay.Core.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.Label.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Broadplay",
+      "target": "Broiler.UI",
+      "project": "src/Broiler.Broadplay/Broiler.Broadplay.Core.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.ListView.Stage",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Broadplay",
+      "target": "Broiler.UI",
+      "project": "src/Broiler.Broadplay/Broiler.Broadplay.Core.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.MediaStage.Stage",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Broadplay",
+      "target": "Broiler.UI",
+      "project": "src/Broiler.Broadplay/Broiler.Broadplay.Core.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.MediaTransport.Stage",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Broadplay",
+      "target": "Broiler.UI",
+      "project": "src/Broiler.Broadplay/Broiler.Broadplay.Core.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.Menu.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Broadplay",
+      "target": "Broiler.UI",
+      "project": "src/Broiler.Broadplay/Broiler.Broadplay.Core.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.Panel.Stage",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Broadplay",
+      "target": "Broiler.UI",
+      "project": "src/Broiler.Broadplay/Broiler.Broadplay.Core.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.Slider.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Broadplay",
+      "target": "Broiler.UI",
+      "project": "src/Broiler.Broadplay/Broiler.Broadplay.Core.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.Stage",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Broadplay",
+      "target": "Broiler.UI",
+      "project": "src/Broiler.Broadplay/Broiler.Broadplay.Core.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.TileGrid.Stage",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Broadplay",
+      "target": "Broiler.UI",
+      "project": "src/Broiler.Broadplay/Broiler.Broadplay.Core.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.Toolbar.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Broadplay",
+      "target": "Broiler.UI",
+      "project": "src/Broiler.Broadplay/Broiler.Broadplay.Core.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.Tooltip.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Broadplay",
+      "target": "Broiler.UI",
+      "project": "src/Broiler.Broadplay/Broiler.Broadplay.Core.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.Window.Stage",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Broadplay",
+      "target": "Broiler.UI",
+      "project": "src/Broiler.Broadplay/Broiler.Broadplay.Core.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.Window.Standard",
+      "condition": ""
+    },
     {
       "source": "Broiler.Browser",
       "target": "Broiler.Hosting",
@@ -337,6 +805,14 @@
       "project": "src/Broiler.Browser.Core/Broiler.Browser.Core.csproj",
       "kind": "PackageReference",
       "reference": "Broiler.Dom.Html",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Browser",
+      "target": "Broiler.JS",
+      "project": "src/Broiler.Browser.Core/Broiler.Browser.Core.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.ECMAScript.Frontend",
       "condition": ""
     },
     {
@@ -461,7 +937,7 @@
     },
     {
       "source": "Broiler.Browser",
-      "target": "Broiler.UI",
+      "target": "Broiler.UI.Shell",
       "project": "src/Broiler.Browser.Core/Broiler.Browser.Core.csproj",
       "kind": "PackageReference",
       "reference": "Broiler.UI.FileDialog.Standard",
@@ -478,6 +954,14 @@
     {
       "source": "Broiler.Browser",
       "target": "Broiler.UI",
+      "project": "src/Broiler.Browser.Core/Broiler.Browser.Core.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.Menu.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Browser",
+      "target": "Broiler.UI.Shell",
       "project": "src/Broiler.Browser.Core/Broiler.Browser.Core.csproj",
       "kind": "PackageReference",
       "reference": "Broiler.UI.PrintDialog.Standard",
@@ -501,7 +985,7 @@
     },
     {
       "source": "Broiler.Browser",
-      "target": "Broiler.Documents",
+      "target": "Broiler.Documents.Codecs.Pdf",
       "project": "src/Broiler.Browser.Linux/Broiler.Browser.Linux.csproj",
       "kind": "PackageReference",
       "reference": "Broiler.Documents.Pdf",
@@ -588,6 +1072,22 @@
       "condition": ""
     },
     {
+      "source": "Broiler.Browser",
+      "target": "Broiler.Native",
+      "project": "src/Broiler.Browser.Windows/Broiler.Browser.Windows.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Native.Windows",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Browser",
+      "target": "Broiler.Native",
+      "project": "src/Broiler.Traffic/Broiler.Traffic.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Native.Windows",
+      "condition": ""
+    },
+    {
       "source": "Broiler.CSS",
       "target": "Broiler.DOM",
       "project": "Broiler.CSS.Dom/Broiler.CSS.Dom.csproj",
@@ -597,10 +1097,34 @@
     },
     {
       "source": "Broiler.Cells",
+      "target": "Broiler.Hosting",
+      "project": "src/Broiler.Cells.Android/Broiler.Cells.Android.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Hosting.Android",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Cells",
+      "target": "Broiler.Media",
+      "project": "src/Broiler.Cells.Android/Broiler.Cells.Android.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Media.Image.Managed",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Cells",
       "target": "Broiler.UI",
       "project": "src/Broiler.Cells.Controls/Broiler.Cells.Controls.csproj",
       "kind": "PackageReference",
       "reference": "Broiler.UI.Edit.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Cells",
+      "target": "Broiler.UI",
+      "project": "src/Broiler.Cells.Controls/Broiler.Cells.Controls.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.Label.Standard",
       "condition": ""
     },
     {
@@ -621,19 +1145,283 @@
     },
     {
       "source": "Broiler.Cells",
-      "target": "Broiler.Documents",
+      "target": "Broiler.Documents.Codecs",
       "project": "src/Broiler.Cells.Core/Broiler.Cells.Core.csproj",
-      "kind": "ProjectReference",
-      "reference": "..\\..\\..\\Broiler.Documents\\src\\Broiler.Documents.Csv\\Broiler.Documents.Csv.csproj",
-      "condition": "Exists('..\\..\\..\\Broiler.Documents\\src\\Broiler.Documents.Csv\\Broiler.Documents.Csv.csproj')"
+      "kind": "PackageReference",
+      "reference": "Broiler.Documents.Csv",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Cells",
+      "target": "Broiler.Documents.Codecs",
+      "project": "src/Broiler.Cells.Core/Broiler.Cells.Core.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Documents.Html",
+      "condition": ""
     },
     {
       "source": "Broiler.Cells",
       "target": "Broiler.Documents",
       "project": "src/Broiler.Cells.Core/Broiler.Cells.Core.csproj",
       "kind": "PackageReference",
-      "reference": "Broiler.Documents.Csv",
-      "condition": "!Exists('..\\..\\..\\Broiler.Documents\\src\\Broiler.Documents.Csv\\Broiler.Documents.Csv.csproj')"
+      "reference": "Broiler.Documents.Model",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Cells",
+      "target": "Broiler.Documents.Codecs",
+      "project": "src/Broiler.Cells.Core/Broiler.Cells.Core.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Documents.Ods",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Cells",
+      "target": "Broiler.Documents.Codecs.Pdf",
+      "project": "src/Broiler.Cells.Core/Broiler.Cells.Core.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Documents.Pdf",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Cells",
+      "target": "Broiler.Documents.Codecs",
+      "project": "src/Broiler.Cells.Core/Broiler.Cells.Core.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Documents.Xls",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Cells",
+      "target": "Broiler.Documents.Codecs",
+      "project": "src/Broiler.Cells.Core/Broiler.Cells.Core.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Documents.Xlsx",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Cells",
+      "target": "Broiler.Graphics",
+      "project": "src/Broiler.Cells.Linux/Broiler.Cells.Linux.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Graphics",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Cells",
+      "target": "Broiler.Graphics",
+      "project": "src/Broiler.Cells.Linux/Broiler.Cells.Linux.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Graphics.Linux",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Cells",
+      "target": "Broiler.Graphics",
+      "project": "src/Broiler.Cells.Linux/Broiler.Cells.Linux.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Graphics.Linux.OpenGL",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Cells",
+      "target": "Broiler.Hosting",
+      "project": "src/Broiler.Cells.Linux/Broiler.Cells.Linux.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Hosting.Linux",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Cells",
+      "target": "Broiler.Input",
+      "project": "src/Broiler.Cells.Linux/Broiler.Cells.Linux.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Input.Keyboard.Linux",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Cells",
+      "target": "Broiler.Input",
+      "project": "src/Broiler.Cells.Linux/Broiler.Cells.Linux.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Input.Linux",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Cells",
+      "target": "Broiler.Input",
+      "project": "src/Broiler.Cells.Linux/Broiler.Cells.Linux.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Input.Mouse.Linux",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Cells",
+      "target": "Broiler.Media",
+      "project": "src/Broiler.Cells.Linux/Broiler.Cells.Linux.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Media.Image.Managed",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Cells",
+      "target": "Broiler.Documents",
+      "project": "src/Broiler.Cells.UI/Broiler.Cells.UI.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Documents.Pagination",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Cells",
+      "target": "Broiler.Graphics",
+      "project": "src/Broiler.Cells.UI/Broiler.Cells.UI.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Graphics",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Cells",
+      "target": "Broiler.Media",
+      "project": "src/Broiler.Cells.UI/Broiler.Cells.UI.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Media.Image.Managed",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Cells",
+      "target": "Broiler.UI",
+      "project": "src/Broiler.Cells.UI/Broiler.Cells.UI.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Cells",
+      "target": "Broiler.UI.Shell",
+      "project": "src/Broiler.Cells.UI/Broiler.Cells.UI.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.AboutDialog.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Cells",
+      "target": "Broiler.UI",
+      "project": "src/Broiler.Cells.UI/Broiler.Cells.UI.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.Button.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Cells",
+      "target": "Broiler.UI.Shell",
+      "project": "src/Broiler.Cells.UI/Broiler.Cells.UI.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.ColorDialog.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Cells",
+      "target": "Broiler.UI",
+      "project": "src/Broiler.Cells.UI/Broiler.Cells.UI.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.Dialog.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Cells",
+      "target": "Broiler.UI",
+      "project": "src/Broiler.Cells.UI/Broiler.Cells.UI.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.Edit.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Cells",
+      "target": "Broiler.UI.Shell",
+      "project": "src/Broiler.Cells.UI/Broiler.Cells.UI.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.FileDialog.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Cells",
+      "target": "Broiler.UI",
+      "project": "src/Broiler.Cells.UI/Broiler.Cells.UI.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.Label.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Cells",
+      "target": "Broiler.UI",
+      "project": "src/Broiler.Cells.UI/Broiler.Cells.UI.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.Menu.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Cells",
+      "target": "Broiler.UI.Shell",
+      "project": "src/Broiler.Cells.UI/Broiler.Cells.UI.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.PrintDialog.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Cells",
+      "target": "Broiler.UI",
+      "project": "src/Broiler.Cells.UI/Broiler.Cells.UI.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Cells",
+      "target": "Broiler.UI",
+      "project": "src/Broiler.Cells.UI/Broiler.Cells.UI.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.TabView.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Cells",
+      "target": "Broiler.UI",
+      "project": "src/Broiler.Cells.UI/Broiler.Cells.UI.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.Toolbar.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Cells",
+      "target": "Broiler.UI",
+      "project": "src/Broiler.Cells.UI/Broiler.Cells.UI.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.Tooltip.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Cells",
+      "target": "Broiler.UI",
+      "project": "src/Broiler.Cells.UI/Broiler.Cells.UI.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.Window.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Cells",
+      "target": "Broiler.Graphics",
+      "project": "src/Broiler.Cells.WebAssembly/Broiler.Cells.WebAssembly.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Graphics.WebAssembly",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Cells",
+      "target": "Broiler.Media",
+      "project": "src/Broiler.Cells.WebAssembly/Broiler.Cells.WebAssembly.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Media.Image.Managed",
+      "condition": ""
     },
     {
       "source": "Broiler.Cells",
@@ -653,58 +1441,10 @@
     },
     {
       "source": "Broiler.Cells",
-      "target": "Broiler.UI",
+      "target": "Broiler.Native",
       "project": "src/Broiler.Cells.Windows/Broiler.Cells.Windows.csproj",
       "kind": "PackageReference",
-      "reference": "Broiler.UI.AboutDialog.Standard",
-      "condition": ""
-    },
-    {
-      "source": "Broiler.Cells",
-      "target": "Broiler.UI",
-      "project": "src/Broiler.Cells.Windows/Broiler.Cells.Windows.csproj",
-      "kind": "PackageReference",
-      "reference": "Broiler.UI.Button.Standard",
-      "condition": ""
-    },
-    {
-      "source": "Broiler.Cells",
-      "target": "Broiler.UI",
-      "project": "src/Broiler.Cells.Windows/Broiler.Cells.Windows.csproj",
-      "kind": "PackageReference",
-      "reference": "Broiler.UI.Dialog.Standard",
-      "condition": ""
-    },
-    {
-      "source": "Broiler.Cells",
-      "target": "Broiler.UI",
-      "project": "src/Broiler.Cells.Windows/Broiler.Cells.Windows.csproj",
-      "kind": "PackageReference",
-      "reference": "Broiler.UI.FileDialog.Standard",
-      "condition": ""
-    },
-    {
-      "source": "Broiler.Cells",
-      "target": "Broiler.UI",
-      "project": "src/Broiler.Cells.Windows/Broiler.Cells.Windows.csproj",
-      "kind": "PackageReference",
-      "reference": "Broiler.UI.Label.Standard",
-      "condition": ""
-    },
-    {
-      "source": "Broiler.Cells",
-      "target": "Broiler.UI",
-      "project": "src/Broiler.Cells.Windows/Broiler.Cells.Windows.csproj",
-      "kind": "PackageReference",
-      "reference": "Broiler.UI.Menu.Standard",
-      "condition": ""
-    },
-    {
-      "source": "Broiler.Cells",
-      "target": "Broiler.UI",
-      "project": "src/Broiler.Cells.Windows/Broiler.Cells.Windows.csproj",
-      "kind": "PackageReference",
-      "reference": "Broiler.UI.Window.Standard",
+      "reference": "Broiler.Native.Windows",
       "condition": ""
     },
     {
@@ -717,7 +1457,7 @@
     },
     {
       "source": "Broiler.Code",
-      "target": "Broiler.UI",
+      "target": "Broiler.UI.Extended",
       "project": "src/Broiler.Code.Core/Broiler.Code.Core.csproj",
       "kind": "PackageReference",
       "reference": "Broiler.UI.CodeEditor",
@@ -797,7 +1537,7 @@
     },
     {
       "source": "Broiler.Code",
-      "target": "Broiler.UI",
+      "target": "Broiler.UI.Extended",
       "project": "src/Broiler.Code.Language.CSharp.Roslyn/Broiler.Code.Language.CSharp.Roslyn.csproj",
       "kind": "PackageReference",
       "reference": "Broiler.UI.CodeEditor",
@@ -805,7 +1545,7 @@
     },
     {
       "source": "Broiler.Code",
-      "target": "Broiler.UI",
+      "target": "Broiler.UI.Extended",
       "project": "src/Broiler.Code.Language.CSharp.Syntax/Broiler.Code.Language.CSharp.Syntax.csproj",
       "kind": "PackageReference",
       "reference": "Broiler.UI.CodeEditor",
@@ -853,7 +1593,7 @@
     },
     {
       "source": "Broiler.Code",
-      "target": "Broiler.UI",
+      "target": "Broiler.UI.Extended",
       "project": "src/Broiler.Code.Linux/Broiler.Code.Linux.csproj",
       "kind": "PackageReference",
       "reference": "Broiler.UI.CodeEditor.Standard",
@@ -949,6 +1689,14 @@
     },
     {
       "source": "Broiler.Code",
+      "target": "Broiler.Native",
+      "project": "src/Broiler.Code.Windows/Broiler.Code.Windows.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Native.Windows",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Code",
       "target": "Broiler.UI",
       "project": "src/Broiler.Code.Windows/Broiler.Code.Windows.csproj",
       "kind": "PackageReference",
@@ -957,7 +1705,7 @@
     },
     {
       "source": "Broiler.Code",
-      "target": "Broiler.UI",
+      "target": "Broiler.UI.Extended",
       "project": "src/Broiler.Code.Windows/Broiler.Code.Windows.csproj",
       "kind": "PackageReference",
       "reference": "Broiler.UI.CodeEditor.Standard",
@@ -1038,38 +1786,6 @@
     {
       "source": "Broiler.Documents",
       "target": "Broiler.Graphics",
-      "project": "src/Broiler.Documents.Cli/Broiler.Documents.Cli.csproj",
-      "kind": "PackageReference",
-      "reference": "Broiler.Graphics",
-      "condition": ""
-    },
-    {
-      "source": "Broiler.Documents",
-      "target": "Broiler.Media",
-      "project": "src/Broiler.Documents.Cli/Broiler.Documents.Cli.csproj",
-      "kind": "PackageReference",
-      "reference": "Broiler.Media.Image.Managed",
-      "condition": ""
-    },
-    {
-      "source": "Broiler.Documents",
-      "target": "Broiler.DOM",
-      "project": "src/Broiler.Documents.Html/Broiler.Documents.Html.csproj",
-      "kind": "PackageReference",
-      "reference": "Broiler.Dom",
-      "condition": ""
-    },
-    {
-      "source": "Broiler.Documents",
-      "target": "Broiler.DOM",
-      "project": "src/Broiler.Documents.Html/Broiler.Documents.Html.csproj",
-      "kind": "PackageReference",
-      "reference": "Broiler.Dom.Html",
-      "condition": ""
-    },
-    {
-      "source": "Broiler.Documents",
-      "target": "Broiler.Graphics",
       "project": "src/Broiler.Documents.Model/Broiler.Documents.Model.csproj",
       "kind": "PackageReference",
       "reference": "Broiler.Graphics",
@@ -1084,7 +1800,255 @@
       "condition": ""
     },
     {
-      "source": "Broiler.Documents",
+      "source": "Broiler.Documents.Codecs",
+      "target": "Broiler.Documents",
+      "project": "src/Broiler.Documents.Cli/Broiler.Documents.Cli.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Documents",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Documents.Codecs",
+      "target": "Broiler.Documents",
+      "project": "src/Broiler.Documents.Cli/Broiler.Documents.Cli.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Documents.FormatCodes",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Documents.Codecs",
+      "target": "Broiler.Documents",
+      "project": "src/Broiler.Documents.Cli/Broiler.Documents.Cli.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Documents.Model",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Documents.Codecs",
+      "target": "Broiler.Documents",
+      "project": "src/Broiler.Documents.Cli/Broiler.Documents.Cli.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Documents.Pagination",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Documents.Codecs",
+      "target": "Broiler.Documents.Codecs.Pdf",
+      "project": "src/Broiler.Documents.Cli/Broiler.Documents.Cli.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Documents.Pdf",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Documents.Codecs",
+      "target": "Broiler.Documents.Codecs.Pdf",
+      "project": "src/Broiler.Documents.Cli/Broiler.Documents.Cli.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Documents.Pdf.Images",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Documents.Codecs",
+      "target": "Broiler.Graphics",
+      "project": "src/Broiler.Documents.Cli/Broiler.Documents.Cli.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Graphics",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Documents.Codecs",
+      "target": "Broiler.Media",
+      "project": "src/Broiler.Documents.Cli/Broiler.Documents.Cli.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Media.Image.Managed",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Documents.Codecs",
+      "target": "Broiler.Documents",
+      "project": "src/Broiler.Documents.Csv/Broiler.Documents.Csv.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Documents",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Documents.Codecs",
+      "target": "Broiler.Documents",
+      "project": "src/Broiler.Documents.Csv/Broiler.Documents.Csv.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Documents.Model",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Documents.Codecs",
+      "target": "Broiler.Documents",
+      "project": "src/Broiler.Documents.Doc/Broiler.Documents.Doc.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Documents",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Documents.Codecs",
+      "target": "Broiler.Documents",
+      "project": "src/Broiler.Documents.Doc/Broiler.Documents.Doc.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Documents.Model",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Documents.Codecs",
+      "target": "Broiler.Documents",
+      "project": "src/Broiler.Documents.Docx/Broiler.Documents.Docx.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Documents",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Documents.Codecs",
+      "target": "Broiler.Documents",
+      "project": "src/Broiler.Documents.Docx/Broiler.Documents.Docx.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Documents.Model",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Documents.Codecs",
+      "target": "Broiler.Documents",
+      "project": "src/Broiler.Documents.Html/Broiler.Documents.Html.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Documents",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Documents.Codecs",
+      "target": "Broiler.Documents",
+      "project": "src/Broiler.Documents.Html/Broiler.Documents.Html.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Documents.Model",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Documents.Codecs",
+      "target": "Broiler.DOM",
+      "project": "src/Broiler.Documents.Html/Broiler.Documents.Html.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Dom",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Documents.Codecs",
+      "target": "Broiler.DOM",
+      "project": "src/Broiler.Documents.Html/Broiler.Documents.Html.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Dom.Html",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Documents.Codecs",
+      "target": "Broiler.Documents",
+      "project": "src/Broiler.Documents.LegacyOffice/Broiler.Documents.LegacyOffice.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Documents",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Documents.Codecs",
+      "target": "Broiler.Documents",
+      "project": "src/Broiler.Documents.Markdown/Broiler.Documents.Markdown.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Documents",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Documents.Codecs",
+      "target": "Broiler.Documents",
+      "project": "src/Broiler.Documents.Markdown/Broiler.Documents.Markdown.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Documents.Model",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Documents.Codecs",
+      "target": "Broiler.Documents",
+      "project": "src/Broiler.Documents.Ods/Broiler.Documents.Ods.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Documents",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Documents.Codecs",
+      "target": "Broiler.Documents",
+      "project": "src/Broiler.Documents.Ods/Broiler.Documents.Ods.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Documents.Model",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Documents.Codecs",
+      "target": "Broiler.Documents",
+      "project": "src/Broiler.Documents.Odt/Broiler.Documents.Odt.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Documents",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Documents.Codecs",
+      "target": "Broiler.Documents",
+      "project": "src/Broiler.Documents.Odt/Broiler.Documents.Odt.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Documents.Model",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Documents.Codecs",
+      "target": "Broiler.Documents",
+      "project": "src/Broiler.Documents.Rtf/Broiler.Documents.Rtf.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Documents",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Documents.Codecs",
+      "target": "Broiler.Documents",
+      "project": "src/Broiler.Documents.Rtf/Broiler.Documents.Rtf.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Documents.Model",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Documents.Codecs",
+      "target": "Broiler.Documents",
+      "project": "src/Broiler.Documents.Xls/Broiler.Documents.Xls.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Documents",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Documents.Codecs",
+      "target": "Broiler.Documents",
+      "project": "src/Broiler.Documents.Xls/Broiler.Documents.Xls.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Documents.Model",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Documents.Codecs",
+      "target": "Broiler.Documents",
+      "project": "src/Broiler.Documents.Xlsx/Broiler.Documents.Xlsx.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Documents",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Documents.Codecs",
+      "target": "Broiler.Documents",
+      "project": "src/Broiler.Documents.Xlsx/Broiler.Documents.Xlsx.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Documents.Model",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Documents.Codecs.Pdf",
       "target": "Broiler.Graphics",
       "project": "src/Broiler.Documents.Pdf.Fonts/Broiler.Documents.Pdf.Fonts.csproj",
       "kind": "PackageReference",
@@ -1092,11 +2056,259 @@
       "condition": ""
     },
     {
-      "source": "Broiler.Documents",
+      "source": "Broiler.Documents.Codecs.Pdf",
       "target": "Broiler.Media",
       "project": "src/Broiler.Documents.Pdf.Images/Broiler.Documents.Pdf.Images.csproj",
       "kind": "PackageReference",
       "reference": "Broiler.Media.Image.Managed",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Documents.Codecs.Pdf",
+      "target": "Broiler.Documents",
+      "project": "src/Broiler.Documents.Pdf/Broiler.Documents.Pdf.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Documents",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Documents.Codecs.Pdf",
+      "target": "Broiler.Documents",
+      "project": "src/Broiler.Documents.Pdf/Broiler.Documents.Pdf.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Documents.Model",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Fond",
+      "target": "Broiler.Graphics",
+      "project": "src/Broiler.Fond.Host.Desktop/Broiler.Fond.Host.Desktop.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Graphics",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Fond",
+      "target": "Broiler.Graphics",
+      "project": "src/Broiler.Fond.Host.Desktop/Broiler.Fond.Host.Desktop.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Graphics.Linux",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Fond",
+      "target": "Broiler.Graphics",
+      "project": "src/Broiler.Fond.Host.Desktop/Broiler.Fond.Host.Desktop.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Graphics.Windows",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Fond",
+      "target": "Broiler.Hosting",
+      "project": "src/Broiler.Fond.Host.Desktop/Broiler.Fond.Host.Desktop.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Hosting.Linux",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Fond",
+      "target": "Broiler.Hosting",
+      "project": "src/Broiler.Fond.Host.Desktop/Broiler.Fond.Host.Desktop.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Hosting.Windows",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Fond",
+      "target": "Broiler.Native",
+      "project": "src/Broiler.Fond.Host.Desktop/Broiler.Fond.Host.Desktop.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Native.Windows",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Fond",
+      "target": "Broiler.UI",
+      "project": "src/Broiler.Fond.Host.Desktop/Broiler.Fond.Host.Desktop.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Fond",
+      "target": "Broiler.UI",
+      "project": "src/Broiler.Fond.Host.Desktop/Broiler.Fond.Host.Desktop.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Fond",
+      "target": "Broiler.Graphics",
+      "project": "src/Broiler.Fond.Presentation/Broiler.Fond.Presentation.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Graphics",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Fond",
+      "target": "Broiler.UI",
+      "project": "src/Broiler.Fond.Presentation/Broiler.Fond.Presentation.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Fond",
+      "target": "Broiler.UI.Shell",
+      "project": "src/Broiler.Fond.Presentation/Broiler.Fond.Presentation.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.AboutDialog.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Fond",
+      "target": "Broiler.UI",
+      "project": "src/Broiler.Fond.Presentation/Broiler.Fond.Presentation.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.Button.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Fond",
+      "target": "Broiler.UI",
+      "project": "src/Broiler.Fond.Presentation/Broiler.Fond.Presentation.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.CheckBox.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Fond",
+      "target": "Broiler.UI",
+      "project": "src/Broiler.Fond.Presentation/Broiler.Fond.Presentation.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.ComboBox.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Fond",
+      "target": "Broiler.UI",
+      "project": "src/Broiler.Fond.Presentation/Broiler.Fond.Presentation.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.Dialog.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Fond",
+      "target": "Broiler.UI",
+      "project": "src/Broiler.Fond.Presentation/Broiler.Fond.Presentation.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.Edit.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Fond",
+      "target": "Broiler.UI",
+      "project": "src/Broiler.Fond.Presentation/Broiler.Fond.Presentation.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.Label.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Fond",
+      "target": "Broiler.UI",
+      "project": "src/Broiler.Fond.Presentation/Broiler.Fond.Presentation.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.ListView.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Fond",
+      "target": "Broiler.UI",
+      "project": "src/Broiler.Fond.Presentation/Broiler.Fond.Presentation.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.Menu.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Fond",
+      "target": "Broiler.UI",
+      "project": "src/Broiler.Fond.Presentation/Broiler.Fond.Presentation.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.Panel.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Fond",
+      "target": "Broiler.UI",
+      "project": "src/Broiler.Fond.Presentation/Broiler.Fond.Presentation.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.ProgressBar.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Fond",
+      "target": "Broiler.UI",
+      "project": "src/Broiler.Fond.Presentation/Broiler.Fond.Presentation.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.RadioButton.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Fond",
+      "target": "Broiler.UI",
+      "project": "src/Broiler.Fond.Presentation/Broiler.Fond.Presentation.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.ScrollView.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Fond",
+      "target": "Broiler.UI",
+      "project": "src/Broiler.Fond.Presentation/Broiler.Fond.Presentation.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.Splitter.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Fond",
+      "target": "Broiler.UI",
+      "project": "src/Broiler.Fond.Presentation/Broiler.Fond.Presentation.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Fond",
+      "target": "Broiler.UI",
+      "project": "src/Broiler.Fond.Presentation/Broiler.Fond.Presentation.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.TabView.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Fond",
+      "target": "Broiler.UI",
+      "project": "src/Broiler.Fond.Presentation/Broiler.Fond.Presentation.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.Toolbar.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Fond",
+      "target": "Broiler.UI",
+      "project": "src/Broiler.Fond.Presentation/Broiler.Fond.Presentation.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.Tooltip.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Fond",
+      "target": "Broiler.UI",
+      "project": "src/Broiler.Fond.Presentation/Broiler.Fond.Presentation.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.Window.Standard",
       "condition": ""
     },
     {
@@ -1269,6 +2481,14 @@
     },
     {
       "source": "Broiler.Hosting",
+      "target": "Broiler.UI.Shell",
+      "project": "src/Broiler.Hosting.Android/Broiler.Hosting.Android.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.PrintDialog",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Hosting",
       "target": "Broiler.Graphics",
       "project": "src/Broiler.Hosting.Linux/Broiler.Hosting.Linux.csproj",
       "kind": "PackageReference",
@@ -1341,6 +2561,22 @@
     },
     {
       "source": "Broiler.Hosting",
+      "target": "Broiler.Input",
+      "project": "src/Broiler.Hosting.Linux/Broiler.Hosting.Linux.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Input.Scanner",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Hosting",
+      "target": "Broiler.Input",
+      "project": "src/Broiler.Hosting.Linux/Broiler.Hosting.Linux.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Input.Scanner.Linux",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Hosting",
       "target": "Broiler.Native",
       "project": "src/Broiler.Hosting.Linux/Broiler.Hosting.Linux.csproj",
       "kind": "PackageReference",
@@ -1361,6 +2597,22 @@
       "project": "src/Broiler.Hosting.Linux/Broiler.Hosting.Linux.csproj",
       "kind": "PackageReference",
       "reference": "Broiler.UI",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Hosting",
+      "target": "Broiler.UI.Shell",
+      "project": "src/Broiler.Hosting.Linux/Broiler.Hosting.Linux.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.PrintDialog",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Hosting",
+      "target": "Broiler.UI.Shell",
+      "project": "src/Broiler.Hosting.Linux/Broiler.Hosting.Linux.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.ScanDialog",
       "condition": ""
     },
     {
@@ -1401,6 +2653,22 @@
       "project": "src/Broiler.Hosting.Windows/Broiler.Hosting.Windows.csproj",
       "kind": "PackageReference",
       "reference": "Broiler.Input.Keyboard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Hosting",
+      "target": "Broiler.Input",
+      "project": "src/Broiler.Hosting.Windows/Broiler.Hosting.Windows.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Input.Scanner",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Hosting",
+      "target": "Broiler.Input",
+      "project": "src/Broiler.Hosting.Windows/Broiler.Hosting.Windows.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Input.Scanner.Windows",
       "condition": ""
     },
     {
@@ -1461,10 +2729,26 @@
     },
     {
       "source": "Broiler.Hosting",
-      "target": "Broiler.UI",
+      "target": "Broiler.UI.Shell",
+      "project": "src/Broiler.Hosting.Windows/Broiler.Hosting.Windows.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.PrintDialog",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Hosting",
+      "target": "Broiler.UI.Extended",
       "project": "src/Broiler.Hosting.Windows/Broiler.Hosting.Windows.csproj",
       "kind": "PackageReference",
       "reference": "Broiler.UI.RichEdit",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Hosting",
+      "target": "Broiler.UI.Shell",
+      "project": "src/Broiler.Hosting.Windows/Broiler.Hosting.Windows.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.ScanDialog",
       "condition": ""
     },
     {
@@ -1630,9 +2914,41 @@
     {
       "source": "Broiler.Input",
       "target": "Broiler.Native",
+      "project": "src/Broiler.Input.Scanner.Windows/Broiler.Input.Scanner.Windows.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Native.Windows",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Input",
+      "target": "Broiler.Native",
       "project": "src/Broiler.Input.Windows/Broiler.Input.Windows.csproj",
       "kind": "PackageReference",
       "reference": "Broiler.Native.Windows",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.JS",
+      "target": "Broiler.Unicode",
+      "project": "Broiler.ECMAScript/Broiler.ECMAScript.Frontend/Broiler.ECMAScript.Frontend.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Unicode.Algorithms",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.JS",
+      "target": "Broiler.Unicode",
+      "project": "Broiler.ECMAScript/Broiler.ECMAScript.Intl/Broiler.ECMAScript.Intl.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Unicode.Algorithms",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.JS",
+      "target": "Broiler.Unicode",
+      "project": "Broiler.ECMAScript/Broiler.ECMAScript.Probe/Broiler.ECMAScript.Probe.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Unicode.Generation",
       "condition": ""
     },
     {
@@ -1648,7 +2964,39 @@
       "target": "Broiler.Unicode",
       "project": "Broiler.JS/Broiler.JavaScript.BuiltIns/Broiler.JavaScript.BuiltIns.csproj",
       "kind": "PackageReference",
-      "reference": "Broiler.Unicode.Cldr.LocaleData",
+      "reference": "Broiler.Unicode.Segmentation",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.JS",
+      "target": "Broiler.RegEx",
+      "project": "Broiler.JS/Broiler.JavaScript.Expressions/Broiler.JavaScript.Expressions.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Regex",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.JS",
+      "target": "Broiler.Unicode",
+      "project": "Broiler.JS/Broiler.JavaScript.Expressions/Broiler.JavaScript.Expressions.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Unicode.Algorithms",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.JS",
+      "target": "Broiler.RegEx",
+      "project": "Broiler.JS/Broiler.JavaScript.Parser/Broiler.JavaScript.Parser.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Regex",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.JS",
+      "target": "Broiler.RegEx",
+      "project": "Broiler.JS/Broiler.JavaScript.Portable.Compiler/Broiler.JavaScript.Portable.Compiler.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Regex",
       "condition": ""
     },
     {
@@ -1740,11 +3088,43 @@
       "condition": ""
     },
     {
+      "source": "Broiler.Layout",
+      "target": "Broiler.Media",
+      "project": "Broiler.Layout/Broiler.Layout.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Media.Image",
+      "condition": ""
+    },
+    {
       "source": "Broiler.Mail",
       "target": "Broiler.Hosting",
       "project": "src/Broiler.Mail.Android/Broiler.Mail.Android.csproj",
       "kind": "PackageReference",
       "reference": "Broiler.Hosting.Android",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Mail",
+      "target": "Broiler.Media",
+      "project": "src/Broiler.Mail.Application/Broiler.Mail.Application.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Media.Image.Managed",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Mail",
+      "target": "Broiler.UI.Shell",
+      "project": "src/Broiler.Mail.Application/Broiler.Mail.Application.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.AboutDialog",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Mail",
+      "target": "Broiler.UI.Shell",
+      "project": "src/Broiler.Mail.Application/Broiler.Mail.Application.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.AboutDialog.Standard",
       "condition": ""
     },
     {
@@ -1777,6 +3157,14 @@
       "project": "src/Broiler.Mail.Application/Broiler.Mail.Application.csproj",
       "kind": "PackageReference",
       "reference": "Broiler.UI.Edit.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Mail",
+      "target": "Broiler.UI.Shell",
+      "project": "src/Broiler.Mail.Application/Broiler.Mail.Application.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.FileDialog.Standard",
       "condition": ""
     },
     {
@@ -1821,7 +3209,7 @@
     },
     {
       "source": "Broiler.Mail",
-      "target": "Broiler.UI",
+      "target": "Broiler.UI.Extended",
       "project": "src/Broiler.Mail.Application/Broiler.Mail.Application.csproj",
       "kind": "PackageReference",
       "reference": "Broiler.UI.RichEdit.Standard",
@@ -1877,6 +3265,14 @@
     },
     {
       "source": "Broiler.Mail",
+      "target": "Broiler.Data",
+      "project": "src/Broiler.Mail.Infrastructure/Broiler.Mail.Infrastructure.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Data.AdoNet",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Mail",
       "target": "Broiler.Graphics",
       "project": "src/Broiler.Mail.Linux/Broiler.Mail.Linux.csproj",
       "kind": "PackageReference",
@@ -1889,6 +3285,14 @@
       "project": "src/Broiler.Mail.Linux/Broiler.Mail.Linux.csproj",
       "kind": "PackageReference",
       "reference": "Broiler.Hosting.Linux",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Mail",
+      "target": "Broiler.Media",
+      "project": "src/Broiler.Mail.Linux/Broiler.Mail.Linux.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Media.Image.Managed",
       "condition": ""
     },
     {
@@ -1948,6 +3352,30 @@
       "condition": ""
     },
     {
+      "source": "Broiler.Mail",
+      "target": "Broiler.Net",
+      "project": "src/Broiler.Mail.Windows/Broiler.Mail.Windows.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Net",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Mail",
+      "target": "Broiler.UI",
+      "project": "src/Broiler.Mail.Windows/Broiler.Mail.Windows.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.Menu.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Mail",
+      "target": "Broiler.UI",
+      "project": "src/Broiler.Mail.Windows/Broiler.Mail.Windows.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.Tooltip.Standard",
+      "condition": ""
+    },
+    {
       "source": "Broiler.Media",
       "target": "Broiler.Native",
       "project": "src/Broiler.Media.Image.Managed/Broiler.Media.Image.Managed.csproj",
@@ -1965,7 +3393,119 @@
     },
     {
       "source": "Broiler.Plate",
-      "target": "Broiler.Documents",
+      "target": "Broiler.Documents.Codecs.Pdf",
+      "project": "src/Broiler.Plate.Linux/Broiler.Plate.Linux.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Documents.Pdf",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Plate",
+      "target": "Broiler.Documents.Codecs.Pdf",
+      "project": "src/Broiler.Plate.Linux/Broiler.Plate.Linux.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Documents.Pdf.Images",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Plate",
+      "target": "Broiler.Graphics",
+      "project": "src/Broiler.Plate.Linux/Broiler.Plate.Linux.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Graphics",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Plate",
+      "target": "Broiler.Graphics",
+      "project": "src/Broiler.Plate.Linux/Broiler.Plate.Linux.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Graphics.Linux",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Plate",
+      "target": "Broiler.Graphics",
+      "project": "src/Broiler.Plate.Linux/Broiler.Plate.Linux.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Graphics.Linux.OpenGL",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Plate",
+      "target": "Broiler.Hosting",
+      "project": "src/Broiler.Plate.Linux/Broiler.Plate.Linux.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Hosting.Linux",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Plate",
+      "target": "Broiler.Input",
+      "project": "src/Broiler.Plate.Linux/Broiler.Plate.Linux.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Input.Keyboard.Linux",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Plate",
+      "target": "Broiler.Input",
+      "project": "src/Broiler.Plate.Linux/Broiler.Plate.Linux.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Input.Linux",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Plate",
+      "target": "Broiler.Input",
+      "project": "src/Broiler.Plate.Linux/Broiler.Plate.Linux.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Input.Mouse.Linux",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Plate",
+      "target": "Broiler.Media",
+      "project": "src/Broiler.Plate.Linux/Broiler.Plate.Linux.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Media.Image.Managed",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Plate",
+      "target": "Broiler.Documents.Codecs.Pdf",
+      "project": "src/Broiler.Plate.WebAssembly/Broiler.Plate.WebAssembly.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Documents.Pdf",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Plate",
+      "target": "Broiler.Documents.Codecs.Pdf",
+      "project": "src/Broiler.Plate.WebAssembly/Broiler.Plate.WebAssembly.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Documents.Pdf.Images",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Plate",
+      "target": "Broiler.Graphics",
+      "project": "src/Broiler.Plate.WebAssembly/Broiler.Plate.WebAssembly.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Graphics.WebAssembly",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Plate",
+      "target": "Broiler.Hosting",
+      "project": "src/Broiler.Plate.WebAssembly/Broiler.Plate.WebAssembly.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Hosting.WebAssembly",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Plate",
+      "target": "Broiler.Documents.Codecs.Pdf",
       "project": "src/Broiler.Plate.Windows/Broiler.Plate.Windows.csproj",
       "kind": "PackageReference",
       "reference": "Broiler.Documents.Pdf",
@@ -1973,7 +3513,7 @@
     },
     {
       "source": "Broiler.Plate",
-      "target": "Broiler.Documents",
+      "target": "Broiler.Documents.Codecs.Pdf",
       "project": "src/Broiler.Plate.Windows/Broiler.Plate.Windows.csproj",
       "kind": "PackageReference",
       "reference": "Broiler.Documents.Pdf.Images",
@@ -2013,7 +3553,15 @@
     },
     {
       "source": "Broiler.Plate",
-      "target": "Broiler.Documents",
+      "target": "Broiler.Native",
+      "project": "src/Broiler.Plate.Windows/Broiler.Plate.Windows.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Native.Windows",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Plate",
+      "target": "Broiler.Documents.Codecs",
       "project": "src/Broiler.Plate/Broiler.Plate.Core.csproj",
       "kind": "PackageReference",
       "reference": "Broiler.Documents.Docx",
@@ -2021,7 +3569,7 @@
     },
     {
       "source": "Broiler.Plate",
-      "target": "Broiler.Documents",
+      "target": "Broiler.Documents.Codecs",
       "project": "src/Broiler.Plate/Broiler.Plate.Core.csproj",
       "kind": "PackageReference",
       "reference": "Broiler.Documents.Html",
@@ -2029,7 +3577,7 @@
     },
     {
       "source": "Broiler.Plate",
-      "target": "Broiler.Documents",
+      "target": "Broiler.Documents.Codecs",
       "project": "src/Broiler.Plate/Broiler.Plate.Core.csproj",
       "kind": "PackageReference",
       "reference": "Broiler.Documents.Markdown",
@@ -2053,7 +3601,7 @@
     },
     {
       "source": "Broiler.Plate",
-      "target": "Broiler.Documents",
+      "target": "Broiler.Documents.Codecs",
       "project": "src/Broiler.Plate/Broiler.Plate.Core.csproj",
       "kind": "PackageReference",
       "reference": "Broiler.Documents.Rtf",
@@ -2077,7 +3625,7 @@
     },
     {
       "source": "Broiler.Plate",
-      "target": "Broiler.UI",
+      "target": "Broiler.UI.Shell",
       "project": "src/Broiler.Plate/Broiler.Plate.Core.csproj",
       "kind": "PackageReference",
       "reference": "Broiler.UI.AboutDialog",
@@ -2085,7 +3633,7 @@
     },
     {
       "source": "Broiler.Plate",
-      "target": "Broiler.UI",
+      "target": "Broiler.UI.Shell",
       "project": "src/Broiler.Plate/Broiler.Plate.Core.csproj",
       "kind": "PackageReference",
       "reference": "Broiler.UI.AboutDialog.Standard",
@@ -2101,7 +3649,7 @@
     },
     {
       "source": "Broiler.Plate",
-      "target": "Broiler.UI",
+      "target": "Broiler.UI.Shell",
       "project": "src/Broiler.Plate/Broiler.Plate.Core.csproj",
       "kind": "PackageReference",
       "reference": "Broiler.UI.FileDialog.Standard",
@@ -2133,7 +3681,7 @@
     },
     {
       "source": "Broiler.Plate",
-      "target": "Broiler.UI",
+      "target": "Broiler.UI.Shell",
       "project": "src/Broiler.Plate/Broiler.Plate.Core.csproj",
       "kind": "PackageReference",
       "reference": "Broiler.UI.PrintDialog.Standard",
@@ -2141,10 +3689,18 @@
     },
     {
       "source": "Broiler.Plate",
-      "target": "Broiler.UI",
+      "target": "Broiler.UI.Extended",
       "project": "src/Broiler.Plate/Broiler.Plate.Core.csproj",
       "kind": "PackageReference",
       "reference": "Broiler.UI.RichEdit.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Plate",
+      "target": "Broiler.UI.Shell",
+      "project": "src/Broiler.Plate/Broiler.Plate.Core.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.ScanDialog.Standard",
       "condition": ""
     },
     {
@@ -2160,6 +3716,14 @@
       "target": "Broiler.UI",
       "project": "src/Broiler.Plate/Broiler.Plate.Core.csproj",
       "kind": "PackageReference",
+      "reference": "Broiler.UI.Tooltip.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Plate",
+      "target": "Broiler.UI",
+      "project": "src/Broiler.Plate/Broiler.Plate.Core.csproj",
+      "kind": "PackageReference",
       "reference": "Broiler.UI.Window.Standard",
       "condition": ""
     },
@@ -2168,15 +3732,15 @@
       "target": "Broiler.Unicode",
       "project": "Broiler.Regex/Broiler.Regex.csproj",
       "kind": "PackageReference",
-      "reference": "Broiler.UniCode.Emoji.StringProperties",
+      "reference": "Broiler.Unicode.Algorithms",
       "condition": ""
     },
     {
       "source": "Broiler.RegEx",
       "target": "Broiler.Unicode",
-      "project": "Broiler.Regex/Broiler.Regex.csproj",
+      "project": "probes/Regex.Probe/Regex.Probe.csproj",
       "kind": "PackageReference",
-      "reference": "Broiler.UniCode.Properties",
+      "reference": "Broiler.Unicode.Tables",
       "condition": ""
     },
     {
@@ -2286,7 +3850,31 @@
     {
       "source": "Broiler.UI",
       "target": "Broiler.Graphics",
-      "project": "src/Abstractions/Shell/Broiler.UI.AboutDialog/Broiler.UI.AboutDialog.csproj",
+      "project": "src/Abstractions/Media/Broiler.UI.MediaCard/Broiler.UI.MediaCard.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Graphics",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI",
+      "target": "Broiler.Graphics",
+      "project": "src/Abstractions/Media/Broiler.UI.MediaStage/Broiler.UI.MediaStage.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Graphics",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI",
+      "target": "Broiler.Graphics",
+      "project": "src/Abstractions/Media/Broiler.UI.MediaTransport/Broiler.UI.MediaTransport.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Graphics",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI",
+      "target": "Broiler.Graphics",
+      "project": "src/Abstractions/Media/Broiler.UI.TileGrid/Broiler.UI.TileGrid.csproj",
       "kind": "PackageReference",
       "reference": "Broiler.Graphics",
       "condition": ""
@@ -2295,30 +3883,6 @@
       "source": "Broiler.UI",
       "target": "Broiler.Graphics",
       "project": "src/Abstractions/Shell/Broiler.UI.Dialog/Broiler.UI.Dialog.csproj",
-      "kind": "PackageReference",
-      "reference": "Broiler.Graphics",
-      "condition": ""
-    },
-    {
-      "source": "Broiler.UI",
-      "target": "Broiler.Graphics",
-      "project": "src/Abstractions/Shell/Broiler.UI.FileDialog/Broiler.UI.FileDialog.csproj",
-      "kind": "PackageReference",
-      "reference": "Broiler.Graphics",
-      "condition": ""
-    },
-    {
-      "source": "Broiler.UI",
-      "target": "Broiler.Graphics",
-      "project": "src/Abstractions/Shell/Broiler.UI.FontDialog/Broiler.UI.FontDialog.csproj",
-      "kind": "PackageReference",
-      "reference": "Broiler.Graphics",
-      "condition": ""
-    },
-    {
-      "source": "Broiler.UI",
-      "target": "Broiler.Graphics",
-      "project": "src/Abstractions/Shell/Broiler.UI.PrintDialog/Broiler.UI.PrintDialog.csproj",
       "kind": "PackageReference",
       "reference": "Broiler.Graphics",
       "condition": ""
@@ -2342,47 +3906,7 @@
     {
       "source": "Broiler.UI",
       "target": "Broiler.Graphics",
-      "project": "src/Abstractions/Text/Broiler.UI.CodeEditor/Broiler.UI.CodeEditor.csproj",
-      "kind": "PackageReference",
-      "reference": "Broiler.Graphics",
-      "condition": ""
-    },
-    {
-      "source": "Broiler.UI",
-      "target": "Broiler.Graphics",
       "project": "src/Abstractions/Text/Broiler.UI.Edit/Broiler.UI.Edit.csproj",
-      "kind": "PackageReference",
-      "reference": "Broiler.Graphics",
-      "condition": ""
-    },
-    {
-      "source": "Broiler.UI",
-      "target": "Broiler.Documents",
-      "project": "src/Abstractions/Text/Broiler.UI.FormatCodeView/Broiler.UI.FormatCodeView.csproj",
-      "kind": "PackageReference",
-      "reference": "Broiler.Documents.FormatCodes",
-      "condition": ""
-    },
-    {
-      "source": "Broiler.UI",
-      "target": "Broiler.Graphics",
-      "project": "src/Abstractions/Text/Broiler.UI.FormatCodeView/Broiler.UI.FormatCodeView.csproj",
-      "kind": "PackageReference",
-      "reference": "Broiler.Graphics",
-      "condition": ""
-    },
-    {
-      "source": "Broiler.UI",
-      "target": "Broiler.Documents",
-      "project": "src/Abstractions/Text/Broiler.UI.RichEdit/Broiler.UI.RichEdit.csproj",
-      "kind": "PackageReference",
-      "reference": "Broiler.Documents.Model",
-      "condition": ""
-    },
-    {
-      "source": "Broiler.UI",
-      "target": "Broiler.Graphics",
-      "project": "src/Abstractions/Text/Broiler.UI.RichEdit/Broiler.UI.RichEdit.csproj",
       "kind": "PackageReference",
       "reference": "Broiler.Graphics",
       "condition": ""
@@ -2439,6 +3963,14 @@
       "source": "Broiler.UI",
       "target": "Broiler.Graphics",
       "project": "src/Abstractions/ValueAndSelection/Broiler.UI.TreeView/Broiler.UI.TreeView.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Graphics",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI",
+      "target": "Broiler.Graphics",
+      "project": "src/Foundation/Broiler.UI.Stage/Broiler.UI.Stage.csproj",
       "kind": "PackageReference",
       "reference": "Broiler.Graphics",
       "condition": ""
@@ -2505,6 +4037,150 @@
       "project": "src/Foundation/Broiler.UI/Broiler.UI.csproj",
       "kind": "PackageReference",
       "reference": "Broiler.Input.Touch",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI",
+      "target": "Broiler.Graphics",
+      "project": "src/Implementations/Stage/Commands/Broiler.UI.Button.Stage/Broiler.UI.Button.Stage.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Graphics",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI",
+      "target": "Broiler.Graphics",
+      "project": "src/Implementations/Stage/Commands/Broiler.UI.Menu.Stage/Broiler.UI.Menu.Stage.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Graphics",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI",
+      "target": "Broiler.Graphics",
+      "project": "src/Implementations/Stage/Commands/Broiler.UI.ToggleButton.Stage/Broiler.UI.ToggleButton.Stage.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Graphics",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI",
+      "target": "Broiler.Graphics",
+      "project": "src/Implementations/Stage/Content/Broiler.UI.ImageView.Stage/Broiler.UI.ImageView.Stage.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Graphics",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI",
+      "target": "Broiler.Graphics",
+      "project": "src/Implementations/Stage/Content/Broiler.UI.Label.Stage/Broiler.UI.Label.Stage.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Graphics",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI",
+      "target": "Broiler.Graphics",
+      "project": "src/Implementations/Stage/Content/Broiler.UI.ProgressBar.Stage/Broiler.UI.ProgressBar.Stage.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Graphics",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI",
+      "target": "Broiler.Graphics",
+      "project": "src/Implementations/Stage/Layout/Broiler.UI.Panel.Stage/Broiler.UI.Panel.Stage.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Graphics",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI",
+      "target": "Broiler.Graphics",
+      "project": "src/Implementations/Stage/Layout/Broiler.UI.ScrollView.Stage/Broiler.UI.ScrollView.Stage.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Graphics",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI",
+      "target": "Broiler.Graphics",
+      "project": "src/Implementations/Stage/Media/Broiler.UI.MediaCard.Stage/Broiler.UI.MediaCard.Stage.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Graphics",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI",
+      "target": "Broiler.Graphics",
+      "project": "src/Implementations/Stage/Media/Broiler.UI.MediaStage.Stage/Broiler.UI.MediaStage.Stage.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Graphics",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI",
+      "target": "Broiler.Graphics",
+      "project": "src/Implementations/Stage/Media/Broiler.UI.MediaTransport.Stage/Broiler.UI.MediaTransport.Stage.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Graphics",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI",
+      "target": "Broiler.Graphics",
+      "project": "src/Implementations/Stage/Media/Broiler.UI.TileGrid.Stage/Broiler.UI.TileGrid.Stage.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Graphics",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI",
+      "target": "Broiler.Graphics",
+      "project": "src/Implementations/Stage/Shell/Broiler.UI.Dialog.Stage/Broiler.UI.Dialog.Stage.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Graphics",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI",
+      "target": "Broiler.Graphics",
+      "project": "src/Implementations/Stage/Shell/Broiler.UI.Window.Stage/Broiler.UI.Window.Stage.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Graphics",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI",
+      "target": "Broiler.Graphics",
+      "project": "src/Implementations/Stage/Text/Broiler.UI.Edit.Stage/Broiler.UI.Edit.Stage.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Graphics",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI",
+      "target": "Broiler.Graphics",
+      "project": "src/Implementations/Stage/ValueAndSelection/Broiler.UI.ComboBox.Stage/Broiler.UI.ComboBox.Stage.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Graphics",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI",
+      "target": "Broiler.Graphics",
+      "project": "src/Implementations/Stage/ValueAndSelection/Broiler.UI.ListView.Stage/Broiler.UI.ListView.Stage.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Graphics",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI",
+      "target": "Broiler.Graphics",
+      "project": "src/Implementations/Stage/ValueAndSelection/Broiler.UI.Slider.Stage/Broiler.UI.Slider.Stage.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Graphics",
       "condition": ""
     },
     {
@@ -2606,39 +4282,7 @@
     {
       "source": "Broiler.UI",
       "target": "Broiler.Graphics",
-      "project": "src/Implementations/Standard/Shell/Broiler.UI.AboutDialog.Standard/Broiler.UI.AboutDialog.Standard.csproj",
-      "kind": "PackageReference",
-      "reference": "Broiler.Graphics",
-      "condition": ""
-    },
-    {
-      "source": "Broiler.UI",
-      "target": "Broiler.Graphics",
       "project": "src/Implementations/Standard/Shell/Broiler.UI.Dialog.Standard/Broiler.UI.Dialog.Standard.csproj",
-      "kind": "PackageReference",
-      "reference": "Broiler.Graphics",
-      "condition": ""
-    },
-    {
-      "source": "Broiler.UI",
-      "target": "Broiler.Graphics",
-      "project": "src/Implementations/Standard/Shell/Broiler.UI.FileDialog.Standard/Broiler.UI.FileDialog.Standard.csproj",
-      "kind": "PackageReference",
-      "reference": "Broiler.Graphics",
-      "condition": ""
-    },
-    {
-      "source": "Broiler.UI",
-      "target": "Broiler.Graphics",
-      "project": "src/Implementations/Standard/Shell/Broiler.UI.FontDialog.Standard/Broiler.UI.FontDialog.Standard.csproj",
-      "kind": "PackageReference",
-      "reference": "Broiler.Graphics",
-      "condition": ""
-    },
-    {
-      "source": "Broiler.UI",
-      "target": "Broiler.Graphics",
-      "project": "src/Implementations/Standard/Shell/Broiler.UI.PrintDialog.Standard/Broiler.UI.PrintDialog.Standard.csproj",
       "kind": "PackageReference",
       "reference": "Broiler.Graphics",
       "condition": ""
@@ -2662,31 +4306,7 @@
     {
       "source": "Broiler.UI",
       "target": "Broiler.Graphics",
-      "project": "src/Implementations/Standard/Text/Broiler.UI.CodeEditor.Standard/Broiler.UI.CodeEditor.Standard.csproj",
-      "kind": "PackageReference",
-      "reference": "Broiler.Graphics",
-      "condition": ""
-    },
-    {
-      "source": "Broiler.UI",
-      "target": "Broiler.Graphics",
       "project": "src/Implementations/Standard/Text/Broiler.UI.Edit.Standard/Broiler.UI.Edit.Standard.csproj",
-      "kind": "PackageReference",
-      "reference": "Broiler.Graphics",
-      "condition": ""
-    },
-    {
-      "source": "Broiler.UI",
-      "target": "Broiler.Graphics",
-      "project": "src/Implementations/Standard/Text/Broiler.UI.FormatCodeView.Standard/Broiler.UI.FormatCodeView.Standard.csproj",
-      "kind": "PackageReference",
-      "reference": "Broiler.Graphics",
-      "condition": ""
-    },
-    {
-      "source": "Broiler.UI",
-      "target": "Broiler.Graphics",
-      "project": "src/Implementations/Standard/Text/Broiler.UI.RichEdit.Standard/Broiler.UI.RichEdit.Standard.csproj",
       "kind": "PackageReference",
       "reference": "Broiler.Graphics",
       "condition": ""
@@ -2748,11 +4368,491 @@
       "condition": ""
     },
     {
-      "source": "Broiler.UI",
+      "source": "Broiler.UI.Extended",
+      "target": "Broiler.Graphics",
+      "project": "src/Abstractions/Text/Broiler.UI.CodeEditor/Broiler.UI.CodeEditor.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Graphics",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI.Extended",
+      "target": "Broiler.UI",
+      "project": "src/Abstractions/Text/Broiler.UI.CodeEditor/Broiler.UI.CodeEditor.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI.Extended",
       "target": "Broiler.Documents",
+      "project": "src/Abstractions/Text/Broiler.UI.FormatCodeView/Broiler.UI.FormatCodeView.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Documents.FormatCodes",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI.Extended",
+      "target": "Broiler.Graphics",
+      "project": "src/Abstractions/Text/Broiler.UI.FormatCodeView/Broiler.UI.FormatCodeView.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Graphics",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI.Extended",
+      "target": "Broiler.UI",
+      "project": "src/Abstractions/Text/Broiler.UI.FormatCodeView/Broiler.UI.FormatCodeView.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI.Extended",
+      "target": "Broiler.Documents",
+      "project": "src/Abstractions/Text/Broiler.UI.RichEdit/Broiler.UI.RichEdit.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Documents.Model",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI.Extended",
+      "target": "Broiler.Graphics",
+      "project": "src/Abstractions/Text/Broiler.UI.RichEdit/Broiler.UI.RichEdit.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Graphics",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI.Extended",
+      "target": "Broiler.UI",
+      "project": "src/Abstractions/Text/Broiler.UI.RichEdit/Broiler.UI.RichEdit.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI.Extended",
+      "target": "Broiler.Graphics",
+      "project": "src/Implementations/Standard/Text/Broiler.UI.CodeEditor.Standard/Broiler.UI.CodeEditor.Standard.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Graphics",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI.Extended",
+      "target": "Broiler.UI",
+      "project": "src/Implementations/Standard/Text/Broiler.UI.CodeEditor.Standard/Broiler.UI.CodeEditor.Standard.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI.Extended",
+      "target": "Broiler.Graphics",
+      "project": "src/Implementations/Standard/Text/Broiler.UI.FormatCodeView.Standard/Broiler.UI.FormatCodeView.Standard.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Graphics",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI.Extended",
+      "target": "Broiler.UI",
+      "project": "src/Implementations/Standard/Text/Broiler.UI.FormatCodeView.Standard/Broiler.UI.FormatCodeView.Standard.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI.Extended",
+      "target": "Broiler.Graphics",
+      "project": "src/Implementations/Standard/Text/Broiler.UI.RichEdit.Standard/Broiler.UI.RichEdit.Standard.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Graphics",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI.Extended",
+      "target": "Broiler.UI",
+      "project": "src/Implementations/Standard/Text/Broiler.UI.RichEdit.Standard/Broiler.UI.RichEdit.Standard.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI.Extended",
+      "target": "Broiler.Documents.Codecs",
       "project": "src/Integrations/RichEdit/Broiler.UI.RichEdit.Rtf/Broiler.UI.RichEdit.Rtf.csproj",
       "kind": "PackageReference",
       "reference": "Broiler.Documents.Rtf",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI.Shell",
+      "target": "Broiler.Graphics",
+      "project": "src/Abstractions/Shell/Broiler.UI.AboutDialog/Broiler.UI.AboutDialog.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Graphics",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI.Shell",
+      "target": "Broiler.UI",
+      "project": "src/Abstractions/Shell/Broiler.UI.AboutDialog/Broiler.UI.AboutDialog.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.Dialog",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI.Shell",
+      "target": "Broiler.Graphics",
+      "project": "src/Abstractions/Shell/Broiler.UI.ColorDialog/Broiler.UI.ColorDialog.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Graphics",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI.Shell",
+      "target": "Broiler.UI",
+      "project": "src/Abstractions/Shell/Broiler.UI.ColorDialog/Broiler.UI.ColorDialog.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.Dialog",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI.Shell",
+      "target": "Broiler.Graphics",
+      "project": "src/Abstractions/Shell/Broiler.UI.FileDialog/Broiler.UI.FileDialog.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Graphics",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI.Shell",
+      "target": "Broiler.UI",
+      "project": "src/Abstractions/Shell/Broiler.UI.FileDialog/Broiler.UI.FileDialog.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.Dialog",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI.Shell",
+      "target": "Broiler.Graphics",
+      "project": "src/Abstractions/Shell/Broiler.UI.FontDialog/Broiler.UI.FontDialog.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Graphics",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI.Shell",
+      "target": "Broiler.UI",
+      "project": "src/Abstractions/Shell/Broiler.UI.FontDialog/Broiler.UI.FontDialog.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.Dialog",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI.Shell",
+      "target": "Broiler.Graphics",
+      "project": "src/Abstractions/Shell/Broiler.UI.PrintDialog/Broiler.UI.PrintDialog.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Graphics",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI.Shell",
+      "target": "Broiler.UI",
+      "project": "src/Abstractions/Shell/Broiler.UI.PrintDialog/Broiler.UI.PrintDialog.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.Dialog",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI.Shell",
+      "target": "Broiler.Graphics",
+      "project": "src/Abstractions/Shell/Broiler.UI.ScanDialog/Broiler.UI.ScanDialog.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Graphics",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI.Shell",
+      "target": "Broiler.UI",
+      "project": "src/Abstractions/Shell/Broiler.UI.ScanDialog/Broiler.UI.ScanDialog.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.Dialog",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI.Shell",
+      "target": "Broiler.Graphics",
+      "project": "src/Implementations/Standard/Shell/Broiler.UI.AboutDialog.Standard/Broiler.UI.AboutDialog.Standard.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Graphics",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI.Shell",
+      "target": "Broiler.UI",
+      "project": "src/Implementations/Standard/Shell/Broiler.UI.AboutDialog.Standard/Broiler.UI.AboutDialog.Standard.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.Button.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI.Shell",
+      "target": "Broiler.UI",
+      "project": "src/Implementations/Standard/Shell/Broiler.UI.AboutDialog.Standard/Broiler.UI.AboutDialog.Standard.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.Label.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI.Shell",
+      "target": "Broiler.UI",
+      "project": "src/Implementations/Standard/Shell/Broiler.UI.AboutDialog.Standard/Broiler.UI.AboutDialog.Standard.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.ListView.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI.Shell",
+      "target": "Broiler.Graphics",
+      "project": "src/Implementations/Standard/Shell/Broiler.UI.ColorDialog.Standard/Broiler.UI.ColorDialog.Standard.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Graphics",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI.Shell",
+      "target": "Broiler.UI",
+      "project": "src/Implementations/Standard/Shell/Broiler.UI.ColorDialog.Standard/Broiler.UI.ColorDialog.Standard.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.Button.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI.Shell",
+      "target": "Broiler.UI",
+      "project": "src/Implementations/Standard/Shell/Broiler.UI.ColorDialog.Standard/Broiler.UI.ColorDialog.Standard.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.Edit.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI.Shell",
+      "target": "Broiler.UI",
+      "project": "src/Implementations/Standard/Shell/Broiler.UI.ColorDialog.Standard/Broiler.UI.ColorDialog.Standard.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.Slider.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI.Shell",
+      "target": "Broiler.UI",
+      "project": "src/Implementations/Standard/Shell/Broiler.UI.ColorDialog.Standard/Broiler.UI.ColorDialog.Standard.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.SpinBox.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI.Shell",
+      "target": "Broiler.Graphics",
+      "project": "src/Implementations/Standard/Shell/Broiler.UI.FileDialog.Standard/Broiler.UI.FileDialog.Standard.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Graphics",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI.Shell",
+      "target": "Broiler.UI",
+      "project": "src/Implementations/Standard/Shell/Broiler.UI.FileDialog.Standard/Broiler.UI.FileDialog.Standard.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.Button.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI.Shell",
+      "target": "Broiler.UI",
+      "project": "src/Implementations/Standard/Shell/Broiler.UI.FileDialog.Standard/Broiler.UI.FileDialog.Standard.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.ComboBox.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI.Shell",
+      "target": "Broiler.UI",
+      "project": "src/Implementations/Standard/Shell/Broiler.UI.FileDialog.Standard/Broiler.UI.FileDialog.Standard.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.Edit.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI.Shell",
+      "target": "Broiler.UI",
+      "project": "src/Implementations/Standard/Shell/Broiler.UI.FileDialog.Standard/Broiler.UI.FileDialog.Standard.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.ListView.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI.Shell",
+      "target": "Broiler.Graphics",
+      "project": "src/Implementations/Standard/Shell/Broiler.UI.FontDialog.Standard/Broiler.UI.FontDialog.Standard.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Graphics",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI.Shell",
+      "target": "Broiler.UI",
+      "project": "src/Implementations/Standard/Shell/Broiler.UI.FontDialog.Standard/Broiler.UI.FontDialog.Standard.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.Button.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI.Shell",
+      "target": "Broiler.UI",
+      "project": "src/Implementations/Standard/Shell/Broiler.UI.FontDialog.Standard/Broiler.UI.FontDialog.Standard.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.ComboBox.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI.Shell",
+      "target": "Broiler.UI",
+      "project": "src/Implementations/Standard/Shell/Broiler.UI.FontDialog.Standard/Broiler.UI.FontDialog.Standard.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.ListView.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI.Shell",
+      "target": "Broiler.UI",
+      "project": "src/Implementations/Standard/Shell/Broiler.UI.FontDialog.Standard/Broiler.UI.FontDialog.Standard.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.SpinBox.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI.Shell",
+      "target": "Broiler.UI",
+      "project": "src/Implementations/Standard/Shell/Broiler.UI.FontDialog.Standard/Broiler.UI.FontDialog.Standard.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.ToggleButton.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI.Shell",
+      "target": "Broiler.Graphics",
+      "project": "src/Implementations/Standard/Shell/Broiler.UI.PrintDialog.Standard/Broiler.UI.PrintDialog.Standard.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Graphics",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI.Shell",
+      "target": "Broiler.UI",
+      "project": "src/Implementations/Standard/Shell/Broiler.UI.PrintDialog.Standard/Broiler.UI.PrintDialog.Standard.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.Button.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI.Shell",
+      "target": "Broiler.UI",
+      "project": "src/Implementations/Standard/Shell/Broiler.UI.PrintDialog.Standard/Broiler.UI.PrintDialog.Standard.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.ComboBox.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI.Shell",
+      "target": "Broiler.UI",
+      "project": "src/Implementations/Standard/Shell/Broiler.UI.PrintDialog.Standard/Broiler.UI.PrintDialog.Standard.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.Edit.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI.Shell",
+      "target": "Broiler.UI",
+      "project": "src/Implementations/Standard/Shell/Broiler.UI.PrintDialog.Standard/Broiler.UI.PrintDialog.Standard.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.PrintPreview.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI.Shell",
+      "target": "Broiler.UI",
+      "project": "src/Implementations/Standard/Shell/Broiler.UI.PrintDialog.Standard/Broiler.UI.PrintDialog.Standard.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.SpinBox.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI.Shell",
+      "target": "Broiler.Graphics",
+      "project": "src/Implementations/Standard/Shell/Broiler.UI.ScanDialog.Standard/Broiler.UI.ScanDialog.Standard.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Graphics",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI.Shell",
+      "target": "Broiler.Input",
+      "project": "src/Implementations/Standard/Shell/Broiler.UI.ScanDialog.Standard/Broiler.UI.ScanDialog.Standard.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Input",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI.Shell",
+      "target": "Broiler.UI",
+      "project": "src/Implementations/Standard/Shell/Broiler.UI.ScanDialog.Standard/Broiler.UI.ScanDialog.Standard.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.Button.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI.Shell",
+      "target": "Broiler.UI",
+      "project": "src/Implementations/Standard/Shell/Broiler.UI.ScanDialog.Standard/Broiler.UI.ScanDialog.Standard.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.ComboBox.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI.Shell",
+      "target": "Broiler.UI",
+      "project": "src/Implementations/Standard/Shell/Broiler.UI.ScanDialog.Standard/Broiler.UI.ScanDialog.Standard.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.PrintPreview.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI.Shell",
+      "target": "Broiler.UI",
+      "project": "src/Implementations/Standard/Shell/Broiler.UI.ScanDialog.Standard/Broiler.UI.ScanDialog.Standard.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.ProgressBar.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.UI.Shell",
+      "target": "Broiler.UI",
+      "project": "src/Implementations/Standard/Shell/Broiler.UI.ScanDialog.Standard/Broiler.UI.ScanDialog.Standard.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.SpinBox.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.VM",
+      "target": "Broiler.Native",
+      "project": "src/Broiler.VM.HyperV/src/Broiler.VM.HyperV/Broiler.VM.HyperV.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Native.Windows",
       "condition": ""
     },
     {
@@ -2766,9 +4866,65 @@
     {
       "source": "Broiler.VM",
       "target": "Broiler.JS",
+      "project": "src/Broiler.VM.Profile.JavaScript.Compiler/Broiler.VM.Profile.JavaScript.Compiler.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.ECMAScript.Frontend",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.VM",
+      "target": "Broiler.Unicode",
+      "project": "src/Broiler.VM.Profile.JavaScript.Compiler/Broiler.VM.Profile.JavaScript.Compiler.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Unicode.Algorithms",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.VM",
+      "target": "Broiler.Unicode",
+      "project": "src/Broiler.VM.Profile.JavaScript.Format/Broiler.VM.Profile.JavaScript.Format.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Unicode.Algorithms",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.VM",
+      "target": "Broiler.Unicode",
+      "project": "src/Broiler.VM.Profile.JavaScript.Intl/Broiler.VM.Profile.JavaScript.Intl.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Unicode.Algorithms",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.VM",
+      "target": "Broiler.Unicode",
+      "project": "src/Broiler.VM.Profile.JavaScript.Intl/Broiler.VM.Profile.JavaScript.Intl.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Unicode.Segmentation",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.VM",
+      "target": "Broiler.JS",
       "project": "src/Broiler.VM.Profile.JavaScript/Broiler.VM.Profile.JavaScript.csproj",
       "kind": "PackageReference",
       "reference": "Broiler.ECMAScript.Algorithms",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.VM",
+      "target": "Broiler.JS",
+      "project": "src/Broiler.VM.Profile.JavaScript/Broiler.VM.Profile.JavaScript.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.ECMAScript.Intl",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.VM",
+      "target": "Broiler.Unicode",
+      "project": "src/Broiler.VM.Profile.JavaScript/Broiler.VM.Profile.JavaScript.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Unicode.Algorithms",
       "condition": ""
     },
     {
@@ -2777,6 +4933,14 @@
       "project": "src/Broiler.Writer.Android/Broiler.Writer.Android.csproj",
       "kind": "PackageReference",
       "reference": "Broiler.Hosting.Android",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Writer",
+      "target": "Broiler.Media",
+      "project": "src/Broiler.Writer.Android/Broiler.Writer.Android.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Media.Image.Managed",
       "condition": ""
     },
     {
@@ -2797,7 +4961,7 @@
     },
     {
       "source": "Broiler.Writer",
-      "target": "Broiler.Documents",
+      "target": "Broiler.Documents.Codecs.Pdf",
       "project": "src/Broiler.Writer.Linux/Broiler.Writer.Linux.csproj",
       "kind": "PackageReference",
       "reference": "Broiler.Documents.Pdf",
@@ -2805,7 +4969,7 @@
     },
     {
       "source": "Broiler.Writer",
-      "target": "Broiler.Documents",
+      "target": "Broiler.Documents.Codecs.Pdf",
       "project": "src/Broiler.Writer.Linux/Broiler.Writer.Linux.csproj",
       "kind": "PackageReference",
       "reference": "Broiler.Documents.Pdf.Fonts",
@@ -2813,7 +4977,7 @@
     },
     {
       "source": "Broiler.Writer",
-      "target": "Broiler.Documents",
+      "target": "Broiler.Documents.Codecs.Pdf",
       "project": "src/Broiler.Writer.Linux/Broiler.Writer.Linux.csproj",
       "kind": "PackageReference",
       "reference": "Broiler.Documents.Pdf.Images",
@@ -2885,6 +5049,30 @@
     },
     {
       "source": "Broiler.Writer",
+      "target": "Broiler.Documents.Codecs.Pdf",
+      "project": "src/Broiler.Writer.WebAssembly/Broiler.Writer.WebAssembly.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Documents.Pdf",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Writer",
+      "target": "Broiler.Documents.Codecs.Pdf",
+      "project": "src/Broiler.Writer.WebAssembly/Broiler.Writer.WebAssembly.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Documents.Pdf.Fonts",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Writer",
+      "target": "Broiler.Documents.Codecs.Pdf",
+      "project": "src/Broiler.Writer.WebAssembly/Broiler.Writer.WebAssembly.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Documents.Pdf.Images",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Writer",
       "target": "Broiler.Graphics",
       "project": "src/Broiler.Writer.WebAssembly/Broiler.Writer.WebAssembly.csproj",
       "kind": "PackageReference",
@@ -2893,7 +5081,23 @@
     },
     {
       "source": "Broiler.Writer",
-      "target": "Broiler.Documents",
+      "target": "Broiler.Hosting",
+      "project": "src/Broiler.Writer.WebAssembly/Broiler.Writer.WebAssembly.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Hosting.WebAssembly",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Writer",
+      "target": "Broiler.Media",
+      "project": "src/Broiler.Writer.WebAssembly/Broiler.Writer.WebAssembly.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Media.Image.Managed",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Writer",
+      "target": "Broiler.Documents.Codecs.Pdf",
       "project": "src/Broiler.Writer.Windows/Broiler.Writer.Windows.csproj",
       "kind": "PackageReference",
       "reference": "Broiler.Documents.Pdf",
@@ -2901,7 +5105,7 @@
     },
     {
       "source": "Broiler.Writer",
-      "target": "Broiler.Documents",
+      "target": "Broiler.Documents.Codecs.Pdf",
       "project": "src/Broiler.Writer.Windows/Broiler.Writer.Windows.csproj",
       "kind": "PackageReference",
       "reference": "Broiler.Documents.Pdf.Fonts",
@@ -2909,7 +5113,7 @@
     },
     {
       "source": "Broiler.Writer",
-      "target": "Broiler.Documents",
+      "target": "Broiler.Documents.Codecs.Pdf",
       "project": "src/Broiler.Writer.Windows/Broiler.Writer.Windows.csproj",
       "kind": "PackageReference",
       "reference": "Broiler.Documents.Pdf.Images",
@@ -2949,7 +5153,31 @@
     },
     {
       "source": "Broiler.Writer",
-      "target": "Broiler.Documents",
+      "target": "Broiler.Native",
+      "project": "src/Broiler.Writer.Windows/Broiler.Writer.Windows.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Native.Windows",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Writer",
+      "target": "Broiler.UI.Extended",
+      "project": "src/Broiler.Writer/Broiler.Writer.Core.csproj",
+      "kind": "ProjectReference",
+      "reference": "$(BroilerUiSourceRoot)\\src\\Implementations\\Standard\\Text\\Broiler.UI.RichEdit.Standard\\Broiler.UI.RichEdit.Standard.csproj",
+      "condition": "'$(UseBroilerUiSource)' == 'true'"
+    },
+    {
+      "source": "Broiler.Writer",
+      "target": "Broiler.Documents.Codecs",
+      "project": "src/Broiler.Writer/Broiler.Writer.Core.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Documents.Doc",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Writer",
+      "target": "Broiler.Documents.Codecs",
       "project": "src/Broiler.Writer/Broiler.Writer.Core.csproj",
       "kind": "PackageReference",
       "reference": "Broiler.Documents.Docx",
@@ -2957,7 +5185,7 @@
     },
     {
       "source": "Broiler.Writer",
-      "target": "Broiler.Documents",
+      "target": "Broiler.Documents.Codecs",
       "project": "src/Broiler.Writer/Broiler.Writer.Core.csproj",
       "kind": "PackageReference",
       "reference": "Broiler.Documents.Html",
@@ -2965,7 +5193,15 @@
     },
     {
       "source": "Broiler.Writer",
-      "target": "Broiler.Documents",
+      "target": "Broiler.Documents.Codecs",
+      "project": "src/Broiler.Writer/Broiler.Writer.Core.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.Documents.LegacyOffice",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Writer",
+      "target": "Broiler.Documents.Codecs",
       "project": "src/Broiler.Writer/Broiler.Writer.Core.csproj",
       "kind": "PackageReference",
       "reference": "Broiler.Documents.Markdown",
@@ -2973,7 +5209,7 @@
     },
     {
       "source": "Broiler.Writer",
-      "target": "Broiler.Documents",
+      "target": "Broiler.Documents.Codecs",
       "project": "src/Broiler.Writer/Broiler.Writer.Core.csproj",
       "kind": "PackageReference",
       "reference": "Broiler.Documents.Odt",
@@ -2989,7 +5225,7 @@
     },
     {
       "source": "Broiler.Writer",
-      "target": "Broiler.Documents",
+      "target": "Broiler.Documents.Codecs",
       "project": "src/Broiler.Writer/Broiler.Writer.Core.csproj",
       "kind": "PackageReference",
       "reference": "Broiler.Documents.Rtf",
@@ -3005,7 +5241,7 @@
     },
     {
       "source": "Broiler.Writer",
-      "target": "Broiler.UI",
+      "target": "Broiler.UI.Shell",
       "project": "src/Broiler.Writer/Broiler.Writer.Core.csproj",
       "kind": "PackageReference",
       "reference": "Broiler.UI.AboutDialog",
@@ -3013,7 +5249,7 @@
     },
     {
       "source": "Broiler.Writer",
-      "target": "Broiler.UI",
+      "target": "Broiler.UI.Shell",
       "project": "src/Broiler.Writer/Broiler.Writer.Core.csproj",
       "kind": "PackageReference",
       "reference": "Broiler.UI.AboutDialog.Standard",
@@ -3025,6 +5261,14 @@
       "project": "src/Broiler.Writer/Broiler.Writer.Core.csproj",
       "kind": "PackageReference",
       "reference": "Broiler.UI.Button.Standard",
+      "condition": ""
+    },
+    {
+      "source": "Broiler.Writer",
+      "target": "Broiler.UI.Shell",
+      "project": "src/Broiler.Writer/Broiler.Writer.Core.csproj",
+      "kind": "PackageReference",
+      "reference": "Broiler.UI.ColorDialog.Standard",
       "condition": ""
     },
     {
@@ -3053,7 +5297,7 @@
     },
     {
       "source": "Broiler.Writer",
-      "target": "Broiler.UI",
+      "target": "Broiler.UI.Shell",
       "project": "src/Broiler.Writer/Broiler.Writer.Core.csproj",
       "kind": "PackageReference",
       "reference": "Broiler.UI.FileDialog.Standard",
@@ -3061,7 +5305,7 @@
     },
     {
       "source": "Broiler.Writer",
-      "target": "Broiler.UI",
+      "target": "Broiler.UI.Shell",
       "project": "src/Broiler.Writer/Broiler.Writer.Core.csproj",
       "kind": "PackageReference",
       "reference": "Broiler.UI.FontDialog.Standard",
@@ -3069,7 +5313,7 @@
     },
     {
       "source": "Broiler.Writer",
-      "target": "Broiler.UI",
+      "target": "Broiler.UI.Extended",
       "project": "src/Broiler.Writer/Broiler.Writer.Core.csproj",
       "kind": "PackageReference",
       "reference": "Broiler.UI.FormatCodeView",
@@ -3077,7 +5321,7 @@
     },
     {
       "source": "Broiler.Writer",
-      "target": "Broiler.UI",
+      "target": "Broiler.UI.Extended",
       "project": "src/Broiler.Writer/Broiler.Writer.Core.csproj",
       "kind": "PackageReference",
       "reference": "Broiler.UI.FormatCodeView.Standard",
@@ -3101,7 +5345,7 @@
     },
     {
       "source": "Broiler.Writer",
-      "target": "Broiler.UI",
+      "target": "Broiler.UI.Shell",
       "project": "src/Broiler.Writer/Broiler.Writer.Core.csproj",
       "kind": "PackageReference",
       "reference": "Broiler.UI.PrintDialog.Standard",
@@ -3109,19 +5353,19 @@
     },
     {
       "source": "Broiler.Writer",
-      "target": "Broiler.UI",
+      "target": "Broiler.UI.Extended",
       "project": "src/Broiler.Writer/Broiler.Writer.Core.csproj",
       "kind": "PackageReference",
       "reference": "Broiler.UI.RichEdit",
-      "condition": ""
+      "condition": "'$(UseBroilerUiSource)' != 'true'"
     },
     {
       "source": "Broiler.Writer",
-      "target": "Broiler.UI",
+      "target": "Broiler.UI.Extended",
       "project": "src/Broiler.Writer/Broiler.Writer.Core.csproj",
       "kind": "PackageReference",
       "reference": "Broiler.UI.RichEdit.Standard",
-      "condition": ""
+      "condition": "'$(UseBroilerUiSource)' != 'true'"
     },
     {
       "source": "Broiler.Writer",

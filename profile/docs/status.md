@@ -2,20 +2,22 @@
 
 [← Back to Broiler Platform](https://github.com/Broiler-Platform)
 
-Broiler is under active development and is **not yet intended for production use**. This summary was reconciled with the aggregate checkout on **23 October 2026**; implementation, test evidence and release acceptance are separate claims.
+Broiler is under active development and is **not yet intended for production use**. This summary was reconciled with the aggregate checkout on **10 December 2026**; implementation, test evidence and release acceptance are separate claims.
 
 ## Platform snapshot
 
 | Area | Current repository evidence |
 |---|---|
-| Repository composition | 27 component submodules; 74 declared cross-component product dependency edges |
-| Applications | Browser, Writer, Code, Plate, Mail and Cells; Fond under development |
-| Application targets | Windows, Linux, Android; Writer also has a WebAssembly head |
-| Mail targets | Windows and Android; Linux remains a placeholder |
-| Self-hosting | BOSS serves the WebAssembly Writer through ASP.NET Core |
-| Document codecs | RTF, HTML, Markdown, DOCX, ODT, CSV; PDF logical-text import and PDF 1.7 writing remain preview capabilities |
-| NativeAOT | Writer Windows/Linux and Plate Windows publish paths; Mail Windows x64/ARM64 validation packaging |
+| Repository composition | 33 `Broiler.*` component submodules (plus the `broiler-platform.github.io` submodule, and in-tree `Broiler.Launcher` and `Broiler.Office.Server`); 128 declared cross-component product dependency edges |
+| Applications | Browser, Mail, Writer, Plate, Cells, Broadplay, Code; Fond under development |
+| Application targets | Windows, Linux, Android, and WebAssembly across the platform (see head matrix in [Architecture](architecture.md)) |
+| Mail targets | Windows and Android; standalone Linux GUI is deferred to Preview 1 (Mail is included in the All-In-One Linux host) |
+| Broiler Platform Suite (Bluebird) | Rebranded from "Broiler Office" to **Broiler Platform Suite** (`Broiler.Launcher`). Codename **Bluebird**: **Preview 0** (unpromoted, .NET Foundation application readiness) covers `Browser`, `Mail` *(Windows)*, `Writer`, `Plate`, and `Cells` in both **Offline** and **Online** NativeAOT Launcher packages; **Preview 1** targets a faster JS engine and production signing. `Broiler.Fond` and `Broiler.Code` are explicitly excluded |
+| Self-hosting | BOSS serves WebAssembly Launcher (`/`), Writer (`/writer/`), Cell (`/cell/`), and Plate (`/plate/`) through ASP.NET Core |
+| Document codecs | `Broiler.Documents` (format-independent core), `Broiler.Documents.Codecs` (RTF, DOC, DOCX, ODT, HTML, Markdown, CSV, TSV, XLSX, XLS, ODS), and `Broiler.Documents.Codecs.Pdf` (PDF import/export) |
+| NativeAOT | Writer, Plate, Cells, Broadplay (`win-x64`), Launcher/All-In-One (`Broiler.Office`), and Mail (`win-x64`/`win-arm64` validation builds) use NativeAOT; Browser (`Broiler.JS` reflection) and Code (Roslyn) remain JIT single-file / framework-dependent |
 | Broiler.VM | Core and JavaScript/WebAssembly profiles implemented in part; VM-0 through VM-7 in progress and unaccepted |
+| Governance & Foundation readiness | Aggregate root carries `LICENSE`, `THIRD_PARTY_NOTICES.md`, `CODE_OF_CONDUCT.md`, `CONTRIBUTING.md`, `SECURITY.md`, `GOVERNANCE.md`, CycloneDX 1.6 `SBOM.cdx.json`, and [`.NET Foundation` application dossier](https://github.com/Broiler-Platform/Broiler/blob/main/docs/dotnet-foundation-application.md) |
 
 ## Standards and visual evidence
 
@@ -25,21 +27,26 @@ The aggregate [roadmap](https://github.com/Broiler-Platform/Broiler/blob/main/do
 
 ## Implemented and in progress
 
-- Shared DOM, CSS, layout, HTML rendering, JavaScript, graphics, input, media, document and UI components exist, with component-owned validation suites.
-- Code includes workspace and C# language-service projects and content-based per-file human-review tooling.
-- Cells, the newest application, is a Windows-only minimal spreadsheet: a 100 × 100 grid with A1-style addresses, in-place editing, row/column selection and resizing, and RFC 4180 CSV open/save through `Broiler.Documents.Csv`. Its three-version roadmap is complete; it has no release and no human-review record.
-- Mail has single-account reading, SMTP composition and HTML preview work. Provider acceptance and renderer process isolation remain release gates; generated packages are unsigned validation builds.
-- Documents provides explicit codec composition. PDF is a subset implementation with optional font and image providers; package generation does not certify PDF conformance or enable every application feature.
-- Printing work includes pagination and PDF spool primitives; the aggregate printing roadmap retains platform and application delivery gates.
-- Fond milestone 1 is in progress, including an in-memory kernel and bounded FinTS parsing against synthetic fixtures. Authenticated protocol security remains pending.
-- VM includes JavaScript and WebAssembly profiles, bytecode execution and native artifact backends. x86-64 execution exists; ARM64 is emitting-only. No accepted VM milestone or advertised support follows from those implementations.
+- Shared DOM, CSS, layout, HTML rendering, JavaScript, graphics, input, media, document, UI, and data components exist, with component-owned validation suites.
+- **Broiler Platform Suite (Bluebird)** unifies Browser, Mail, Writer, Plate, and Cells behind `Broiler.Launcher` with Offline and Online packaging workflows, `suite-release.json` / `suite.lock.json` manifests, SHA-256 verification, and GitHub build provenance attestations; Preview 0 binaries remain unsigned and experimental `Broiler.Fond` / `Broiler.Code` are excluded.
+- **Cells** has expanded into a cross-platform spreadsheet across Windows, Linux, Android, and WebAssembly: multi-sheet workbooks (up to 100 × 100 per sheet), formulas (`SUM`, `AVERAGE`, `IF`), cell appearance/borders dialog, sorting and AutoFilter, and XLSX/ODS/XLS/CSV/TSV/Markdown/HTML/PDF support.
+- **Plate** now spans Windows, Linux, and WebAssembly with document reading (RTF, DOCX, HTML, Markdown, PDF), image viewing, and folder thumbnail gallery browsing.
+- **Writer** spans Windows, Linux, Android, and WebAssembly, adding legacy DOC (`.doc`) open/save support alongside RTF, DOCX, ODT, HTML, Markdown, and PDF opening (Windows/Linux).
+- **Broadplay** is an audio and video player separated from Plate's document workflows, with Media Foundation playback on Windows and media inspection on Linux and WebAssembly.
+- **Code** includes workspace and C# language-service projects (Roslyn) and content-based per-file human-review and code-assurance tooling (`Hairs`).
+- **Mail** includes durable local offline storage backed by `Broiler.Data`, IMAP/SMTP reading and composition, and in-process HTML preview. Provider acceptance and renderer process isolation remain release gates; generated packages are unsigned validation builds.
+- **Documents & UI modularization:** Format-dependent codecs (`Broiler.Documents.Codecs`) and PDF codecs (`Broiler.Documents.Codecs.Pdf`) are extracted from format-independent `Broiler.Documents`; extended controls (`Broiler.UI.Extended`) and shell dialogs (`Broiler.UI.Shell`) are extracted from `Broiler.UI`.
+- **Broiler.Data** provides an in-memory and persistent file-backed KV store, typed tables, secondary indexes, query engine, SQL parser/engine, and minimal ADO.NET provider.
+- **Printing** work includes pagination and PDF spool primitives; the aggregate printing roadmap retains platform and application delivery gates.
+- **Fond** milestone 1 is in progress, including an in-memory kernel, encrypted `BFPE` profile storage, bounded FinTS parsing, and a cross-platform `Broiler.UI` desktop host. Live bank qualification and human release sign-off remain pending.
+- **VM** includes JavaScript and WebAssembly profiles, bytecode execution and native artifact backends. x86-64 execution exists; ARM64 is emitting-only. No accepted VM milestone or advertised support follows from those implementations.
 
 ## Remaining priorities
 
-Current component and aggregate roadmaps track web compatibility and performance, reproducible standards evidence, release and installation paths, printing, collaboration, Android and hardware validation, accessibility, and security review. NuGet package metadata and publish workflows exist; release readiness must be checked against the exact component revision and its review record.
+Current component and aggregate roadmaps track Bluebird Preview 0 publication and .NET Foundation submission, Preview 1 JavaScript engine performance (`Broiler.JS` modernization and `Broiler.VM` JSEAL attachment), reproducible standards evidence, production code signing, renderer isolation, printing, Android and hardware validation, accessibility, and human security review. NuGet package metadata and cross-update/publish workflows exist; release readiness must be checked against the exact component revision and its review record.
 
-Use the [aggregate documentation index](https://github.com/Broiler-Platform/Broiler/blob/main/docs/README.md) to find component-owned plans. For VM acceptance, use its [authoritative status ledger](https://github.com/Broiler-Platform/Broiler.VM/blob/main/docs/roadmap.status.md), rather than inferring completion from a project or API being present.
+Use the [aggregate documentation index](https://github.com/Broiler-Platform/Broiler/blob/main/docs/README.md) to find component-owned plans, including the [Broiler Platform Suite Bluebird roadmap](https://github.com/Broiler-Platform/Broiler/blob/main/docs/broiler-platform-suite-roadmap.md) and [Preview 0 security boundaries](https://github.com/Broiler-Platform/Broiler/blob/main/docs/bluebird-preview-0-security-boundaries.md). For VM acceptance, use its [authoritative status ledger](https://github.com/Broiler-Platform/Broiler.VM/blob/main/docs/roadmap.status.md), rather than inferring completion from a project or API being present.
 
 ## Source records
 
-This summary follows component-owned records: [Mail overview](https://github.com/Broiler-Platform/Broiler.Mail/blob/main/README.md), [Documents formats and PDF gates](https://github.com/Broiler-Platform/Broiler.Documents/blob/main/README.md), [Fond milestone status](https://github.com/Broiler-Platform/Broiler.Fond/blob/main/README.md), and [VM status](https://github.com/Broiler-Platform/Broiler.VM/blob/main/docs/roadmap.status.md). The [graph snapshot](component-map.json) pins the checked component commits; linked main-branch pages can move after this snapshot.
+This summary follows component-owned and aggregate records: [Bluebird roadmap](https://github.com/Broiler-Platform/Broiler/blob/main/docs/broiler-platform-suite-roadmap.md), [Mail overview](https://github.com/Broiler-Platform/Broiler.Mail/blob/main/README.md), [Plate overview](https://github.com/Broiler-Platform/Broiler.Plate/blob/main/README.md), [Cells overview](https://github.com/Broiler-Platform/Broiler.Cells/blob/main/README.md), [Broadplay overview](https://github.com/Broiler-Platform/Broiler.Broadplay/blob/main/README.md), [Data overview](https://github.com/Broiler-Platform/Broiler.Data/blob/main/README.md), [Documents Codecs](https://github.com/Broiler-Platform/Broiler.Documents.Codecs/blob/main/README.md), [Fond milestone status](https://github.com/Broiler-Platform/Broiler.Fond/blob/main/README.md), and [VM status](https://github.com/Broiler-Platform/Broiler.VM/blob/main/docs/roadmap.status.md). The [graph snapshot](component-map.json) pins the checked component commits; linked main-branch pages can move after this snapshot.
